@@ -1,0 +1,61 @@
+name_starts_with,listed_company,start_date,end_date,note,evidence,check_result
+MEDTRONIC,MEDTRONIC,2008-01-01,2099-12-31,Medtronic sites,Own name,No date needed
+COVIDIEN,MEDTRONIC,2015-01-26,2099-12-31,Medtronic acquired Covidien,Script 19 rule; SEC Form 25 2015-01-30,Confirmed; start set to closing date
+OSTEOTECH,MEDTRONIC,2010-11-16,2099-12-31,Medtronic acquired Osteotech,SEC Form 25 2010-11-16,Confirmed; start set to closing date
+PHYSIO CONTROL,MEDTRONIC,2008-01-01,2012-01-30,Medtronic sold Physio-Control to Bain Capital,Medtronic SEC filing: sale completed 2012-01-30,CORRECTED: table said Nov 2011
+PHYSIO CONTROL,STRYKER,2016-04-05,2099-12-31,Stryker acquired Physio-Control,Stryker 8-K exhibit and press release 2016-04-05,Confirmed; start set to closing date
+ZIMMER,ZIMMER BIOMET,2008-01-01,2099-12-31,Zimmer sites before and after Biomet,Script 19 rule,No date needed
+BIOMET,ZIMMER BIOMET,2015-06-24,2099-12-31,Zimmer acquired Biomet (Biomet not exchange-listed before),Script 19 rule,Confirmed; start set to closing date
+ISOMEDIX,STERIS,2008-01-01,2099-12-31,Isomedix is a STERIS subsidiary,Script 19 rule,Confirmed
+STERIS,STERIS,2008-01-01,2099-12-31,STERIS Corp / Ltd / plc,Own name,No date needed
+CANTEL,STERIS,2021-06-02,2099-12-31,STERIS acquired Cantel,SEC Form 25 2021-06-02,Confirmed; start set to closing date
+RESPIRONICS,KONINKLIJKE PHILIPS,2008-03-14,2099-12-31,Philips acquired Respironics,Project override; SEC Form 15 2008-03-27,Confirmed; start set to closing date
+PHILIPS,KONINKLIJKE PHILIPS,2008-01-01,2099-12-31,Philips sites,Own name,No date needed
+SPECTRANETICS,KONINKLIJKE PHILIPS,2017-08-22,2099-12-31,Philips acquired Spectranetics,SEC Form 15 2017-08-22 (closing day not separately confirmed),Confirmed to the month
+VOLCANO,KONINKLIJKE PHILIPS,2015-02-17,2099-12-31,Philips acquired Volcano,Philips release: consolidated from 2015-02-17; completion announced 2015-02-20,Confirmed; start set to closing date
+BARD,BECTON DICKINSON,2017-12-29,2099-12-31,BD acquired C. R. Bard,Script 19 rule; project override; SEC Form 25 2017-12-29,Confirmed; start set to closing date
+C R BARD,BECTON DICKINSON,2017-12-29,2099-12-31,BD acquired C. R. Bard,Script 19 rule; project override; SEC Form 25 2017-12-29,Confirmed; start set to closing date
+CAREFUSION,BECTON DICKINSON,2015-03-17,2099-12-31,BD acquired CareFusion,Script 19 rule; project override,Confirmed; start set to closing date
+MAKO,STRYKER,2013-12-17,2099-12-31,Stryker acquired Mako,SEC Form 25 2013-12-17,Confirmed; start set to closing date
+WRIGHT MEDICAL,STRYKER,2020-11-12,2099-12-31,Stryker acquired Wright Medical,SEC Form 25 2020-11-12,Confirmed to the month; one trade source says December
+SYNOVIS,BAXTER,2012-02-14,2099-12-31,Baxter acquired Synovis,Baxter press release 2012-02-14; SEC Form 25,Confirmed; start set to closing date
+HILL ROM,BAXTER,2021-12-13,2099-12-31,Baxter acquired Hill-Rom,Script 19 rule; SEC Form 25 2021-12-13,Confirmed; start set to closing date
+BIOSPHERE MEDICAL,MERIT MEDICAL,2010-09-10,2099-12-31,Merit acquired BioSphere Medical,SEC Form 25 2010-09-10; Merit SEC filing,Confirmed; start set to closing date
+CYNOSURE,HOLOGIC,2017-03-22,2019-12-30,Hologic owned Cynosure,SEC Form 25 2017-03-22; Hologic sale completed 2019-12-30,Confirmed; dates set
+ARTHROCARE,SMITH & NEPHEW,2014-05-29,2099-12-31,Smith & Nephew acquired ArthroCare,Smith & Nephew 6-K 2014-05-29,Confirmed; start set to closing date
+NUVASIVE,GLOBUS MEDICAL,2023-09-01,2099-12-31,Globus merged with NuVasive,Globus release 2023-09-01; SEC Form 25,Confirmed; start set to closing date
+ALCON,ALCON INC,2008-01-01,2011-04-08,Alcon listed on NYSE until the Novartis merger,Novartis release 2011-04-08; SEC Form 25 2011-04-11,CORRECTED: table showed Alcon listed throughout
+ALCON,NOVARTIS,2011-04-08,2019-04-09,Alcon was a Novartis division,Script 19 rule; Novartis release; Alcon 20-F,CORRECTED: row added
+ALCON,ALCON INC,2019-04-09,2099-12-31,Novartis spun off Alcon,Alcon 20-F: spin-off completed 2019-04-09,CORRECTED: row added
+ABBOTT MEDICAL OPTICS,ABBOTT MEDICAL OPTICS,2008-01-01,2009-02-26,Listed before Abbott bought it,Script 19 rule,CORRECTED: row added
+ABBOTT,ABBOTT LABORATORIES,2008-01-01,2099-12-31,Abbott sites (parent SIC outside device codes),Script 19 rule,No date needed
+ST JUDE MEDICAL,ABBOTT LABORATORIES,2017-01-04,2099-12-31,Abbott acquired St. Jude,SEC Form 25 2017-01-04,Confirmed; start set to closing date
+THORATEC,ST JUDE MEDICAL,2015-10-08,2017-01-04,St. Jude acquired Thoratec,SEC Form 25 2015-10-08; St. Jude release,CORRECTED: row added; period was missing
+THORATEC,ABBOTT LABORATORIES,2017-01-04,2099-12-31,Thoratec via St. Jude,SEC Form 25 2017-01-04,Confirmed; start set to closing date
+ALERE,ABBOTT LABORATORIES,2017-10-03,2099-12-31,Abbott acquired Alere,Script 19 rule,Confirmed; start set to closing date
+ETHICON,JOHNSON & JOHNSON,2008-01-01,2099-12-31,J&J subsidiary,Script 19 rule,Confirmed
+DEPUY,JOHNSON & JOHNSON,2008-01-01,2099-12-31,J&J subsidiary,Script 19 rule; project override,Confirmed
+BIOSENSE WEBSTER,JOHNSON & JOHNSON,2008-01-01,2099-12-31,J&J subsidiary,General knowledge; no ownership change found,Not separately sourced
+ACCLARENT,JOHNSON & JOHNSON,2010-01-27,2024-04-01,J&J owned Acclarent,Project override; Integra Q1 2024 release,CORRECTED: table had no end date
+ACCLARENT,INTEGRA LIFESCIENCES,2024-04-01,2099-12-31,Integra acquired Acclarent,Integra Q1 2024 release: completed April 1,CORRECTED: row added
+CORDIS,JOHNSON & JOHNSON,2008-01-01,2015-10-02,J&J sold Cordis to Cardinal Health,Cardinal Health 10-Q: closed 2015-10-02,CORRECTED: end set to closing date
+CORDIS,CARDINAL HEALTH,2015-10-02,2021-08-02,Cardinal sold Cordis to Hellman & Friedman,Cardinal 10-Q; project override,CORRECTED: start set to closing date
+LIFESCAN,JOHNSON & JOHNSON,2008-01-01,2018-10-01,J&J sold LifeScan to Platinum Equity,Platinum Equity and J&J releases Oct 1-2 2018,Confirmed; end set to closing date
+ANIMAS,JOHNSON & JOHNSON,2008-01-01,2099-12-31,J&J closed Animas operations from Oct 2017; no sale found,J&J press release Oct 2017,CORRECTED: end year 2019 had no source; removed
+MENTOR,JOHNSON & JOHNSON,2009-01-23,2099-12-31,J&J acquired Mentor,Project override; SEC Form 25 2009-01-26,Confirmed; start set to closing date
+SYNTHES,JOHNSON & JOHNSON,2012-06-14,2099-12-31,J&J acquired Synthes,Script 19 rule,Confirmed; start set to closing date
+MICRUS,JOHNSON & JOHNSON,2010-09-27,2099-12-31,J&J acquired Micrus,J&J press release and 8-K,Confirmed; start set to closing date
+ABIOMED,JOHNSON & JOHNSON,2022-12-22,2099-12-31,J&J acquired Abiomed,Script 19 rule; SEC Form 25 2022-12-22,Confirmed; start set to closing date
+CARDINAL HEALTH,CARDINAL HEALTH,2008-01-01,2099-12-31,Parent SIC outside device codes,Own name,No date needed
+GE MEDICAL,GENERAL ELECTRIC,2008-01-01,2023-01-03,GE HealthCare spun off,Project override,Confirmed; end set to spin-off date
+GE HEALTHCARE,GENERAL ELECTRIC,2008-01-01,2023-01-03,GE HealthCare spun off,Project override,Confirmed; end set to spin-off date
+GE HEALTHCARE,GE HEALTHCARE,2023-01-03,2099-12-31,Listed from the spin-off,Project override,Confirmed; start set to spin-off date
+GE MEDICAL,GE HEALTHCARE,2023-01-03,2099-12-31,Listed from the spin-off,Project override,Confirmed; start set to spin-off date
+SIEMENS,SIEMENS,2008-01-01,2014-05-15,Siemens ADR left NYSE,Siemens investor page; SEC Form 25 2014-05-05,Confirmed; end set to delisting date
+BECKMAN COULTER,DANAHER,2011-06-30,2099-12-31,Danaher acquired Beckman Coulter,Script 19 rule; project override,Confirmed; start set to closing date
+CEPHEID,DANAHER,2016-11-04,2099-12-31,Danaher acquired Cepheid,Script 19 rule,Confirmed; start set to closing date
+LEICA,DANAHER,2008-01-01,2099-12-31,Danaher subsidiary,Script 19 rule,Confirmed
+FRESENIUS MEDICAL CARE,FRESENIUS MEDICAL CARE,2008-01-01,2099-12-31,NYSE ADR,Script 19 rule,Confirmed
+FRESENIUS USA,FRESENIUS MEDICAL CARE,2008-01-01,2099-12-31,NYSE ADR,Script 19 rule,Confirmed
+BAUSCH,BAUSCH HEALTH,2013-08-05,2022-05-06,Valeant / Bausch Health owned Bausch + Lomb,Valeant SEC filings: closed 2013-08-05,Confirmed; dates set
+BAUSCH,BAUSCH & LOMB CORP,2022-05-06,2099-12-31,Bausch + Lomb listed itself,Bausch Health release: NYSE trading began 2022-05-06,Confirmed; start set to first trading day
