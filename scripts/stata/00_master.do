@@ -21,7 +21,8 @@ global OUT  "$ROOT/output"
 global DO   "$ROOT/scripts/stata"
 
 * Event-date file built by scripts/24_build_letter_event_dates.py
-global EVENTS "$PROC/letter_event_dates_column5_2026-11-06.csv"
+* Rebuilt 2026-11-29: day 0 = FDA posting date (script 28) for 208 of 214 letters
+global EVENTS "$PROC/letter_event_dates_column5_2026-11-29.csv"
 * Device universe (SIC 3841-3845, FY2008-2025) from the firm-quarter 8-K panel
 global UNIVERSE "$PROC/device_universe_gvkeys_2026-11-06.csv"
 

@@ -1,0 +1,160 @@
+Source: https://www.fda.gov/ICECI/EnforcementActions/WarningLetters/2014/ucm405356.htm (FDA page (fda.gov or archived copy))
+
+Inspections, Compliance, Enforcement, and Criminal Investigations
+
+Home
+
+Inspections, Compliance, Enforcement, and Criminal Investigations
+
+Compliance Actions and Activities
+
+Warning Letters
+
+2014
+
+Department of Health and Human Services
+Public Health Service
+Food and Drug Administration
+
+Chicago District
+550 West Jackson Blvd., 15th Floor
+Chicago, Illinois 60661
+Telephone: 312-353-5863
+
+June 6, 2014
+
+WARNING LETTER
+
+CHI-9-14
+
+VIA UPS NEXT DAY
+
+CORRECTED COPY
+
+Mr. Kieran T. Gallahue
+Chairman and Chief Executive Officer
+CareFusion Corporation
+3750 Torrey View Court
+San Diego, CA 92130
+75438 Knittlingen
+
+Dear Mr. Gallahue:
+
+A United States Food and Drug Administration (FDA) investigator conducted an inspection of your firm, CareFusion 2200, Inc., located at 75 North Fairway Drive, Vernon Hills, Illinois, from September 9, 2013 through November 5, 2013. The investigator determined that CareFusion 2200, Inc. (hereafter referred to as “CareFusion”) operates as a specification developer and complaint file establishment of medical products, including Class I and Class II neonatal and adult breathing circuits for respirators; adult oxygen masks, Chloraprep skin preparation products, diagnostic procedure trays, soft tissue and bone biopsy needles as well as reusable surgical instruments and sterilization containers. Under Section 201(h) of the Federal Food, Drug and Cosmetic Act (the Act) [21 U.S.C. §  321(h)], these products are defined as devices because they are intended for use in the diagnosis of disease or other conditions or in the cure, mitigation, treatment, or prevention of disease, or are intended to affect the structure or function of the body.
+
+The inspection revealed that these devices are adulterated within the meaning of Section 501(h) of the Act [21 U.S.C. § 351(h)], in that the methods used in, or the facilities or controls used for, their manufacturer, processing, packing, or holding are not in conformity with the current Good Manufacturing Practice (CGMP) requirements of the Quality System (QS) Regulation found at Title 21, Code of Federal Regulations (CFR), Part 820.
+
+We received a written response, dated November 25, 2013, from Mr. James G. Leitl, Senior Vice President / General Manager of Medical Specialties, and Mr. Joseph A. Hutson, Vice President, Quality and Regulatory Affairs, for CareFusion, concerning our investigator’s observations noted on the FDA-483, Inspectional Observations, which was issued to Mr. Leitl on November 5, 2013. We address this response below in relation to each of the noted violations. These violations include, but are not limited to, the following:
+
+1.
+
+Your firm has failed to adequately establish procedures for corrective and preventive action, as required by 21 CFR 820.100(a).
+Specifically, your firm has been aware since August 2011 of complaints of debris/particulate matter with the Denver Ascites Shunt and Percutaneous Access Kit with Ascites Shunt. CAPA IS-MN-317 was opened on August 1, 2013 to investigate this issue and closed on August 23, 2013. Review of CAPA IS-MN-317 revealed that the investigation was inadequate because the investigation failed to analyze the debris/particulate matter observed on the shunts and inside the peritoneal catheter/tubing to identify the foreign material and determine the source of the foreign material.
+
+The adequacy of your response cannot be determined at this time. We acknowledge the corrective actions listed in your response, including re-scoping of CAPA IS-MN-317 to include identification of the debris/particulate matter, systemic toxicity testing in an
+(b)(4)
+and a detailed risk assessment. We also acknowledge that changes were made with regard to shunt manufacturing, including improving the cleanroom classification to
+(b)(4)
+, and revising several procedures, including the CAPA procedure (QPL-8.5.2B), the complaint management procedure (QPL-8.2.1A), the risk management procedure (QPL-7.3.2C), and the post market surveillance procedure (QPL-8.2.1D). A re-inspection by FDA will be conducted to verify the adequacy and effective implementation of the corrective actions.
+
+2.
+
+Your firm failed to investigate, where necessary, complaints involving the possible failure of a device to meet any of its specifications, as required by 21 CFR 820.198(c
+). Specifically, your firm has received thirty-two (32) complaints for particulate matter/debris issues associated with the Denver Ascites Shunt and Percutaneous Access Kit with Ascites Shunt since August 2011. Review of ten of the thirty-two complaint investigations revealed that all of the complaints contained the same language, “A review of complaint data identified a previous complaint with a similar failure mode. Review of the previous complaint investigation noted corrective actions including remedial training and improved CME (controlled manufacturing environment) requirements were implemented for the previous complaint.” Your firm could not locate the “previous complaint” or associated complaint investigation and corrective actions referenced in the ten reviewed complaint investigations.
+
+We have reviewed your response and have determined that it is inadequate because your response stated that the “previous complaint” referenced in the observation has been located and it was confirmed that the noted corrective actions were appropriately implemented; however, the “previous complaint” was not included with your firm’s response to support these statements.
+
+Your response also stated that CareFusion performed a 2-year retrospective assessment of all affected shunt complaints, revised and properly documented investigations for each complaint; however, the response included three examples of revised complaint investigations, including CPN-2013-2037, which was received on June 28, 2013 for a report of hair (debris) found inside the sterile packaging of Product Code,
+(b)(4)
+, Lot # 0000473889. It is unclear from your complaint investigation, CPN-2013-2037, what the identity of the product in question is because only the product code is listed. It appears to be related to a Safe-T-Centesis tray assembly which is discussed on page 3 of the investigation form; however, it is unclear why this complaint investigation was included as an example because it (a) does not appear to relate to the Denver Ascites Shunt kits which were the subject of the observation, and (b) the complaint investigation does not support the statements in the response. Specifically, CPN-2013-2037 reports that a review of complaint data determined that the complaint constitutes an isolated event and includes remedial training of employees as a corrective action; however, no documentation was included to show the date of the remedial training or that it had been completed. In addition, CPN-2013-2037 did not refer to CAPA-IS-MN-317 or document an example where a CAPA was referenced to document corrective and/or preventive actions that were being performed for related complaint investigations.
+
+The adequacy of the remaining corrective actions for this observation will need to be verified during a follow-up FDA inspection.
+
+3.
+
+Your firm failed to evaluate and select potential suppliers based on their ability to meet specified requirements, as required by 21 CFR 820.50(a)(1).
+Specifically, supplier evaluations conducted of Level I suppliers were reviewed and deemed acceptable by your firm despite the failure to meet relevant quality system requirements. For example, review of Supplier Self Audit Questionnaire forms for two Level I suppliers of finished goods revealed that pertinent quality system questions were not completed; however, the questionnaires were reviewed and approved by CareFusion without additional follow up.
+
+We have reviewed your response and acknowledge your corrective actions, including the initiation of CAPA VM-GO-335 which determined that the root cause was related to organizational competency.  Your response also indicated that all Supplier Self Audit Questionnaire forms have been reviewed and corrected, as necessary, and re-training of all personnel was performed; however, your response fails to address the quality review of Supplier Self Audit Questionnaire responses for appropriateness. For example, a review of the corrected Supplier Self Audit Questionnaire forms that were included with your response as examples revealed that responses of “Confidential” were found to be listed for straight-forward questions, such as questions regarding the availability of equipment manuals. It is unclear from your response how your firm will address the appropriateness of answers, such as “Confidential”, or if CareFusion has identified a subset of critical questions for which an answer or resolution is necessary.
+
+4.
+
+Your firm failed to adequately establish requirements that must be met by suppliers, as required by 21 CFR 820.50(a).
+Specifically, supplier corrective actions do not always demonstrate that supplier corrective actions are verified and in accordance with CAPA requirements. For example, supplier corrective action, CAR2013000049, was initiated due to occlusion complaints reported for the Mask Air Entrainment Adult 50/CS which is used as a flow selector with nebulizers. Supplier corrective action, CAR2013000049, was determined to be acceptable by CareFusion on June 10, 2013 despite the lack of documentation to verify the corrective actions. The adequacy of your response cannot be determined at this time. We acknowledge the corrective actions listed in your response, including the development of a new supplier corrective action process; however, a re-inspection by FDA will be conducted to verify the adequacy and effective implementation of the corrective actions.
+
+Our inspection also revealed that your firm’s devices are misbranded under Section 502(t)(2) of the Act, 21 U.S.C. § 352(t)(2), in that your firm failed or refused to furnish material or information respecting the device that is required by or under Section 519 of the Act, 21 U.S.C. § 360i, and 21 CFR Part 803 - Medical Device Reporting. Significant violations include, but are not limited to, the following:
+
+Failure of your firm to develop, maintain, and implement written MDR procedures, as required by 21 CFR 803.17(a)(1). For example, after reviewing your firm’s MDR Procedure titled, “CareFusion Product Complaint Management, QPL-8.2.1A”, Issue Date November 20, 2013, it was determined that QPL-8.2.1A does not establish internal systems that provide for timely transmission of complete medical device reports. Specifically, the following was not addressed:
+
+A.
+
+Instructions for how to obtain and complete the FDA 3500A form. For example, the procedure identifies the Form FDA 3500A under Section 3.0 SUPPORTING DOCUMENTS as “FDA Form 3500A: MedWatch Medication and Device Experience Report”. The correct title of the form is “MedWatch Form FDA 3500A Mandatory Reporting”. There are no additional instructions in the procedure describing how your firm will obtain and complete the form.
+
+B.
+
+The procedure does not include the address for where to submit MDR reports: FDA, CDRH, Medical Device Reporting, P.O. Box 3002, Rockville, MD 20847-3002.
+
+If your firm wishes to submit MDR reports via electronic submission it can follow the directions stated at the following URL:
+
+http://www.fda.gov/ForIndustry/FDAeSubmitter/ucm107903.htm
+
+If your firm wishes to discuss MDR reportability criteria or to schedule further communications, it may contact the Reportability Review Team by email at
+ReportabilityReviewTeam@fda.hhs.gov
+.
+
+Our inspection also revealed that the Heated Ventilator & Anesthesia Breathing Circuit is adulterated under Section 501(f)(1)(B) of the Act, 21 U.S.C. § 351(f)(1)(B), because your firm does not have an approved application for premarket approval (PMA) in effect pursuant to Section 515(a) of the Act, 21 U.S.C. § 360e(a), or an approved application for an investigational device exemption under Section 520(g) of the Act, 21 U.S.C. § 360j(g). The Heated Ventilator & Anesthesia Breathing Circuit is also misbranded under Section 502(o) the Act, 21 U.S.C. § 352(o), because your firm did not notify the agency of its intent to introduce the device into commercial distribution in that a notice or other information respecting the modification to the device was not provided to the FDA as required by Section 510(k) of the Act, 21 U.S.C. § 360(k) and 21 CFR 807.81(a)(3)(1).
+
+Specifically, your firm has modified the device cleared under K915226 by making a change in material for the Y-Connector from
+(b)(4)
+to
+(b)(4)
+without studies for leachables and extractables or biological effect. The changes to the gas pathway material can impact the safety of the device and quality of the gas condensates for the patient. Therefore, a new 510(k) is required.
+
+In addition, FDA reviewed the labeling for the Denver Ascites Shunt and Denver Percutaneous Access Kit (PAK) with Ascites (peritoneovenous) shunt and determined  the devices are adulterated under Section 501(f)(1)(B) of the Act, 21 U.S.C. § 351(f)(1)(B), because your firm does not have an approved application for premarket approval (PMA) in effect pursuant to Section 515(a) of the Act, 21 U.S.C. § 360e(a), or an approved application for an investigational device exemption under Section 520(g) of the Act, 21 U.S.C. § 360j(g). The Denver Ascites Shunt and Denver Percutaneous Access Kit (PAK) with Ascites (peritoneovenous) shunt are also misbranded under Section 502(o) the Act, 21 U.S.C. § 352(o), because your firm did not notify the agency of your intent to introduce the devices into commercial distribution in that a notice or other information respecting the modification to the devices was not provided to the FDA as required by Section 510(k) of the Act, 21 U.S.C. § 360(k) and 21 CFR 807.81(a)(3)(1).
+
+Specifically, your firm has modified the device cleared under K011862 by changes in the material which may have influenced its properties due to subsequent manufacturing process changes. These changes can impact the safety and effectiveness of the device; therefore a new 510(k) is required.
+
+For a device requiring premarket approval, the notification required by Section 510(k) of the Act, 21 U.S.C. § 360(k) is deemed satisfied when a PMA is pending before the agency [21 CFR 807.81(b)].  The kind of information that your firm needs to submit in order to obtain approval or clearance for the device is described on the Internet at
+http://www.fda.gov/MedicalDevices/DeviceRegulationandGuidance/HowtoMarketYourDevice/default.htm
+. The FDA will evaluate the information that your firm submits and decide whether the product may be legally marketed.
+
+Our office requests that your firm immediately cease activities that result in the misbranding or adulteration of the Anesthesia Breathing Circuit and the Denver Ascites Shunt and Denver Percutaneous Access Kit (PAK) with Ascites (peritoneovenous) shunt, such as the commercial distribution of these devices.
+
+You should take prompt action to correct the violations addressed in this letter.  Failure to promptly correct these violations may result in regulatory action being initiated by the Food and Drug Administration without further notice.  These actions include, but are not limited to, seizure, injunction, and/or civil money penalties.
+Additionally, premarket approval applications for Class III devices to which the Quality System regulation violations are reasonably related will not be approved until the violations have been corrected. Requests for Certificates to Foreign Governments will not be granted until the violations related to the subject devices have been corrected.
+
+Please notify this office in writing within fifteen (15) working days from the date you receive this letter of the specific steps you have taken to correct the noted violations, including an explanation of how you plan to prevent these violations, or similar violations, from occurring again.  Include documentation of the corrective action you have taken.  If your planned corrections will occur over time, please include a timetable for implementation of those corrections.  If corrective action cannot be completed within 15 working days, state the reason for the delay and the time within which the corrections will be completed.
+
+Your response should be sent to: Carrie Ann Plucinski, Compliance Officer, Food and Drug Administration, 550 W. Jackson Blvd., 15
+th
+floor, Chicago, IL 60661. Refer to the Unique Identification Number (CMS Case # 424144) when replying. If you have any questions about the content of this letter, please contact Ms. Plucinski at 312-596-4224 or via email at
+carrie.plucinski@fda.hhs.gov
+.
+
+Finally, you should know that this letter is not intended to be an all-inclusive list of the violations at your firm’s facility.  It is your firm’s responsibility to ensure compliance with applicable laws and regulations administered by FDA.  Your firm should investigate and determine the causes of the violations and take prompt actions to correct the violations and bring the products into compliance.
+
+Sincerely,
+/S/
+Scott J. MacIntire
+District Director
+
+cc:
+Mr. James G. Leitl
+Senior Vice President / General Manager of Medical Specialties
+CareFusion 2200, Inc.
+75 North Fairway Drive
+Vernon Hills, IL 60061
+
+cc:
+U.S. Food & Drug Administration
+Los Angeles District Office
+19701 Fairchild
+Irvine, CA 92612
+Attn: Alonza E. Cruse, District Director
+
+Close Out Letter
+
+Carefusion 2200 Inc - Close Out Letter 9/17/15
+
+More in
+2014

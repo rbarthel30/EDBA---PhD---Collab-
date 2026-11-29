@@ -1,0 +1,399 @@
+Source: https://www.fda.gov/ICECI/EnforcementActions/WarningLetters/2008/ucm1048099.htm (FDA page (fda.gov or archived copy))
+
+Quick Links: Skip to main page content
+
+Skip to Search
+
+Skip to Topics Menu
+
+Skip to Section Content Menu
+
+Skip to Common Links
+
+U.S. Food & Drug Administration
+
+A to Z Index
+
+Follow FDA
+
+En EspaÃ±ol
+
+Enter Search terms
+
+Home
+
+Food
+
+Drugs
+
+Medical Devices
+
+Radiation-Emitting Products
+
+Vaccines, Blood & Biologics
+
+Animal & Veterinary
+
+Cosmetics
+
+Tobacco Products
+
+Archived Content
+
+The content on this page is provided for reference purposes only. This content has not been altered or updated since it was archived.
+
+Enter Search terms
+
+Inspections, Compliance, Enforcement, and Criminal Investigations
+
+Home
+
+Inspections, Compliance, Enforcement, and Criminal Investigations
+
+Compliance Actions and Activities
+
+Warning Letters
+
+2008
+
+Section Contents Menu
+
+Compliance Actions and Activities
+
+Warning Letters
+
+2008
+
+LifeCell Corporation 10-Oct-08
+
+Department
+of Health and Human Services
+
+Public Health Service
+
+Food and Drug Administration
+
+Central Region
+
+Waterview Corporate Center
+
+10 Waterview Blvd., 3rd Floor
+
+Parsippany, NJ 07054
+
+Telephone (973) 331-4906
+
+October 10, 2008
+
+CERTIFIED MAIL
+
+RETURN RECEIPT REQUESTED
+
+WARNING LETTER
+
+Lisa N. Colleran
+
+President
+
+LifeCell Corporation
+
+1 Millennium Way
+
+Somerville, NJ 08876
+
+09-NWJ-01
+
+Dear Ms. Colleran:
+
+During an inspection of your firm, LifeCell Corporation, located in Somerville, New Jersey on June 10, 2008 through September 3, 2008, investigators from the United States Food and Drug Administration (FDA) determined that your firm manufactures Strattice/LTM. Under section 201(h) of the Federal Food, Drug, and Cosmetic Act (the Act), 21 U.S.C. § 321(h), this product is a device because it is intended for use in the diagnosis of disease or other conditions or in the cure, mitigation, treatment, or prevention of disease, or is intended to affect the structure or function of the body.
+
+This inspection revealed that this device is adulterated within the meaning of section 501(h) of the Act, 21 U.S.C. § 351(h), in that the methods used in, or the facilities or controls used for, its manufacture, packing, storage, or installation are not in conformity with the Current Good Manufacturing Practice (CGMP) requirements of the Quality System (QS) regulation found at Title 21,
+Code of Federal Regulations
+(C.F.R.), Part 820. We received responses from Mr. Daryl A. Roberts, Vice President, Quality, dated September 8, 2008 and September 16, 2008, concerning our investigators' observations noted on the Form FDA 483, List of Inspectional Observations that was issued to you on September 3, 2008. We address these responses below, in relation to each of the noted violations. These violations include, but are not limited to, the following:
+
+1. Failure to adequately validate a process according to established procedures, and failure to control process parameters for validated processes to ensure that the specified requirements continue to be met, as required by 21 C.F.R. § 820.75(a) and (b). Specifically, as described in Observation 7 on the Form FDA 483, your firm has failed to identify and validate the
+[(b)(4)]
+the Strattice device can be
+[(b)(a)]
+. Furthermore, your firm has failed to sufficiently monitor the
+[(b)(4)]
+in order to identify products that may be out of specification. For example:
+
+A) Procedure LOP 21, Revision C, Quality Assurance Validation Policy, dated March 9, 2006, defines validation as the process of establishing documented evidence which provides a high degree of assurance that a specific process consistently produces a product that meets predetermined specifications and quality attributes. Your primary packaging procedures for the Strattice device allow
+[(b)(4)]
+. Your firm has failed to adequately validate the primary packaging procedures for the Strattice device.
+
+B) No limit has been established for the
+[(b)(4)]
+for the Strattice device. The potential sealing problems occurring due to
+[(b)(4)]
+are not documented in the device history records. Furthermore, your firm is not trending the number of
+[(b)(4)]
+.
+
+C) Four lots of Strattice devices failed the
+[(b)(4)]
+test due to problems with
+[(b)(4)]
+This resulted in deviation request 08-2352, dated July 3, 2008, which directs production operators to
+[(b)(4)]
+However, the
+[(b)(4)]
+can appear acceptable upon visual inspection, so the
+[(b)(4)]
+currently relied upon by your firm
+[(b)(4)]
+.
+
+We have reviewed your responses and have concluded that they are inadequate because you do not identify the root cause (e.g., operator error or a possible process problem) for the
+[(b)(4)]
+and
+[(b)(4)]
+Your device history records also do not provide any information on the
+[(b)(4)]
+In order to establish better controls for the
+[(b)(4)]
+it might be necessary to document the number of times and the
+[(b)(4)]
+.
+
+In addition, your firm's responses do not provide any evidence that the corrective actions taken in accordance with deviation request 08-2352 were verified or validated to ensure that such actions are effective and do not adversely affect the finished devices. See 21 C.F.R. § 820. 100(a)(4). The sealing problems described in your deviation investigations of the four lots of Strattice devices that failed the inner pouch strength test suggest that the corrective action of
+[(b)(4)]
+. No information was provided in your response to demonstrate that the corrective actions described in deviation request 08-2352 were effective and did not adversely affect the finished devices.
+
+On page 13 of your September 16, 2008 response, you state that your "corrective action plan is to evaluate and document the significance of the
+[(b)(4)]
+and that "the process parameters will be established within the production procedures." Please include your revised production procedures with your response to this letter. Your implementation of the revised production procedures, as well as your corrective actions for the issues discussed above, will be reviewed during our next scheduled Establishment Inspection.
+
+2. Failure to adequately verify or validate the corrective and preventive action to ensure that such action is effective and does not adversely affect the finished device, as required by 21 C.F.R. § 820.100(a)(4). Specifically, as described in Observation 9 on the Form FDA 483, your firm's LOP14.02.002, Quality Investigation Procedure, Revision A, states that a Quality Investigation Report is to be reviewed to determine whether the corrections identified are sufficient to resolve the identified problem, and if not, the issue is escalated to a CAPA. This procedure states that if a relatively simple corrective and preventive action is required, the action may be documented on the original document, such as a nonconformance report, complaint, or deviation. There is no requirement under this procedure, however, to verify or validate that the corrective actions taken as a result of the investigation do not adversely affect the finished devices. For example:
+
+A) Deviation 08-1984, dated February 12, 2008, requests a waiver for six lots of Strattice devices that were
+[(b)(4)]
+. The product was approved for release and further processing without any form of corrective action after biochemical testing was performed on three of the six lots to show that the product was not adversely affected by
+[(b)(4)]
+. Similarly, deviation 08-2188, dated April 18, 2008, was opened requesting a waiver for seven lots of Strattice devices that were
+[(b)(4)].
+It was determined that no formal corrective action was required because the testing previously performed for deviation 08-1984 demonstrated that the product was not affected by the
+[(b)(4)].
+However, no CAPA was ever opened to identify the root cause for the incidents of
+[(b)(4)]
+or to verify or validate that the actions taken did not adversely affect the finished devices.
+
+B) Quality Investigation report 08-005 was opened on January 28, 2008, because the
+[(b)(4)]
+used in debristling the porcine skin
+[(b)(4)]
+One corrective action taken was to upgrade the
+[(b)(4)]
+This equipment change was not considered a significant corrective action that warranted a CAPA. Thus, under your firm's Quality Investigation Procedure, no verification or validation of this corrective action was required to ensure that the steps taken were effective and did not adversely affect the finished devices. Indeed, on April 22, 2008, it was determined that the corrective actions taken did not resolve this problem.
+
+We have reviewed your responses and have concluded that they are inadequate because your revised Quality Investigation Procedure, LOP14.02.002, Revision B, which was submitted with your September 16, 2008 response, still allows corrective and preventative actions to be performed without verifying or validating the actions to ensure that they are effective and do not adversely affect the finished devices. Section 6.5.1 states that if the "QI investigation determines that no actions, or only immediate actions, are required, then a CAPA does not need to be opened." Your firm defines an immediate action as one taken to address a potentially adverse condition, such as a quarantine of non-conforming product, recall, correction of a hazardous condition, inspection, rework, retraining, equipment repair, etc. Under the CAPA system, however, the types of actions contemplated by your Quality Investigation Procedure would require your firm to control the devices suspected of having nonconformities, including those devices already distributed, pending an evaluation of the product. Thus, the taking of an immediate action, as defined in your firm's Quality Investigation Procedure, LOP 14.02.002, Revision B, should require that a CAPA be opened. Furthermore, it is your firm's responsibility to identify the action(s) needed to correct and prevent recurrence of nonconforming product and other quality problems. See 21 C.F.R. § 820.100(a)(3).
+
+3. Failure to implement and record changes in methods and procedures needed to correct and prevent identified quality problems, as required by 21 C.F.R. § 820.100(a)(5). Specifically, as described in Observation 10 on the Form FDA 483, your firm opened Quality Investigation QI-07-002 on October 26, 2007, because three lots of Strattice devices had failed mechanical testing. In addition, on January 7, 2008, Quality Investigation QI-08-002 was opened because three additional lots of the Strattice devices failed mechanical testing. Your firm has failed to identify and address the root cause of the mechanical testing failures and assess the training needs of your operators. You firm has also failed to revise the LTM Pre-Processing and Processing procedures. For example:
+
+A) Quality Investigation QI-07-002 concluded that the operators were
+[(b)(4)]
+for mechanical testing. The corrective action implemented was to direct the quality control personnel to
+[(b)(4)]
+No verification plan was created to ensure that this corrective action was effective. In addition, the operators were not retrained regarding the significance of
+[(b)(4)]
+.
+
+B) Procedures LOP09.01.125, Revision 7, LTM Pre-Processing and LOT09.01.126, Revision 3, LTM Processing, were not revised at the conclusion of the quality investigation to require operators to look for
+[(b)(4)]
+during the
+[(b)(4)]
+As a result, three additional lots failed mechanical testing, and Quality Investigation QI-08-002 was opened on January 7, 2008.
+
+We have reviewed your responses and have concluded that they were inadequate because, as stated on page 15 of your September 16, 2008 response, you "believe the corrective actions highlighted in response to Observation #9 will also satisfactorily address this observation." As explained in paragraph 3 above, however, the definition of "immediate action" provided in your revised Quality Investigation Procedure would include the mechanical testing incidents described above. As such, these incidents would not trigger the opening of a CAPA, which is necessary in order to identify the corrective and preventative actions needed to prevent their recurrence.
+
+4. Failure to establish procedures for identifying training needs and to ensure that all personnel are trained to adequately perform their assigned responsibilities, as required by 21 C.F.R. § 820.25(b). Specifically, as described in Observations 12 and 13 on the Form FDA 483, an FDA investigator observed your firm's personnel not adequately performing their assigned responsibilities under procedures LOP09.01.134, Revision D, Strattice Processing, and LOP09.03.014, Revision E, Cleanroom Cleaning Strattice Production Facility. For example:
+
+A). LOP909.01.134, Revision D, Strattice Processing, states that the employee acting as the
+[(b)(4)]
+On August 21, 2008, an FDA investigator observed that
+[(b)(4)]
+Later that morning, the circulator was observed
+[(b)(4)]
+This entire operation appeared awkward and suggests that this practice may not be routinely performed. In addition, an FDA investigator observed an operator at another
+[(b)(4)]
+.
+
+B) LOP09.03.014, Revision E, Cleanroom Cleaning Strattice Production Facility, states the cleaning of a hood between lots requires the working surface and sides of the hood to be wiped down. On August 19, 2008, an FDA investigator observed that the operators cleaning
+[(b)(4)]
+after processing failed to wipe the outlet covers located on the back wall of the hoods.
+
+C) Your firm did not have a program in place to re-qualify your employees to document that they remain proficient in aseptic technique.
+
+We have reviewed your responses and the corrections you describe appear to be adequate if they are properly implemented. Your implementation will be reviewed during our next scheduled Establishment Inspection.
+
+5. Failure to establish and maintain procedures to adequately control environmental conditions that,could reasonably be expected to have an adverse effect on product quality, as required by 21 C.F.R. § 820.70(c). Specifically, as described in Observation 12 on the Form FDA 483, LOP09.02.005, your firm's Revisions E and F, to the Environmental Monitoring Strattice Production Cleanroom Facility procedures state that when
+[(b)(4)]
+samples are to be
+[(b)(4)]
+Your firm failed to provide data to support the
+[(b)(4)]
+.
+
+We have reviewed your responses and have concluded that we need additional information in order to evaluate the adequacy of your proposed corrective actions. You have not provided any information to show that the
+[(b)(4)]
+location and have not provided your updated environmental monitoring procedures. On page 19 of your September 16, 2008 response, you state that you will be assessing the worst-case location
+[(b)(4)]
+and will update their environmental monitoring procedures. Please include your revised environmental monitoring procedures with your response to this letter. Your implementation of the revised procedures will be reviewed during our next scheduled Establishment Inspection.
+
+6. Failure to establish and maintain procedures for analyzing reports from all sources of quality data to identify existing and potential causes of nonconforming product or other quality problems, as required by 21 C.F.R. § 820.100(a)(1). Specifically, as described in Observation 15 on the Form FDA 483, your firm opened Quality Investigation QI-08-003 on January 7, 2008, because six lots of Strattice devices failed endotoxin testing. The investigation determined that endotoxin levels were significant on processing equipment, and the data summary report containing the results of the endotoxin testing indicated that errors occurred and references a Test Errors Report. This report was not part of the Quality Investigation records, however, and there is no documentation showing that the Test Errors Report was received and reviewed in order to ascertain the impact of the errors that occurred. In fact, when the FDA investigator asked to view the Test Errors Report during the inspection, it could not be retrieved.
+
+We have reviewed your responses and have concluded that they are inadequate because no documentation was provided with your responses to demonstrate that the Test Errors Report was received and "reviewed at the time the[ errors] occurred by the study director," as you claim on page 21 of your September 16, 2008 response. Furthermore, no documentation was included in your responses regarding the "positive control test" you performed to verify "that the data was valid and not compromised due to the errors." You state that "[a] new procedure will be generated which identifies a quality reviewer 'checklist' that will apply to data collected by Research and Development that supports quality decisions" Please include your new procedure with your response to this letter. Your implementation of this procedure will be reviewed during our next scheduled Establishment Inspection.
+
+7. Failure to establish and maintain procedures for adequately inspecting, testing, or otherwise verifying incoming product as conforming to specified requirements, as required by 21 C.F.R. § 820.80(b). Specifically, as described in Observation 8 on the Form FDA 483, your firm has failed to demonstrate that the incoming porcine skin meets your incoming temperature specification of
+[(b)(4)]
+because only
+[(b)(4)]
+from the entire shipment is measured and recorded. For example:
+
+A) Deviation request 08-2205, which was approved on April 29, 2008, states that porcine skin received from the slaughterhouse must have a temperature verification performed upon receipt.
+[(b)(4)]
+selected at random from the entire shipment, which could consist of as many as
+[(b)(4)]
+bottles, is measured and recorded. However, your firm has not verified that
+[(b)(4)]
+from an entire shipment will adequately represent
+[(b)(4)]
+.
+
+B) No verification study has been performed by your firm
+[(b)(4)]
+throughout the worst-case load configuration and to determine a worst-case location from which to select a sample for
+[(b)(4)]
+.
+
+We have reviewed your responses and have concluded that they are inadequate because deviation request 2532, dated September 12, 2008, states that the
+[(b)(4)]
+of one bottle from each shipper will be measured. (There could be as many as
+[(b)(4)]
+per shipment.) No information was provided with your response to demonstrate that this is an adequate corrective action until your verification study is completed. On pages 13-14 of your September 16, 2008 response, you state that you are in the process of qualifying the load configuration for the
+[(b)(4)]
+and that your "receiving procedures will be updated to reflect the conclusion of the qualification protocol." If available, please provide your revised receiving procedures with your response to this letter. Your implementation of the revised receiving procedures will be reviewed during our next scheduled Establishment Inspection.
+
+You should take prompt action to correct the violations addressed in this letter. Failure to promptly correct these violations may result in regulatory action being initiated by the Food and Drug Administration without further notice. These actions include, but are not limited to, seizure, injunction, and/or civil money penalties. Also, federal agencies are advised of the issuance of all Warning Letters about devices so that they may take this information into account when considering the award of contracts. Additionally, premarket approval applications for Class III devices to which the Quality System regulation deviations are reasonably related will not be approved until the violations have been corrected. Requests for Certificates to Foreign Governments will not be granted until the violations related to the subject devices have been corrected.
+
+Please notify this office in writing within fifteen (15) working days from the date you receive this letter of the specific steps you have taken to correct the noted violations, including an explanation of how you plan to prevent these violations, or similar violations, from occurring again. Include documentation of the corrective action you have taken. If your planned corrections will occur over time, please include a timetable for implementation of those corrections. If corrective action cannot be completed within 15 working days, state the reason for the delay and the time within which the corrections will be completed.
+
+Your response should be sent to: Robert J. Maffei, Compliance Officer, U.S. Food and Drug Administration, 10 Waterview Boulevard, 3rd Floor, Parsippany, New Jersey, 07054. If you have any questions about the content of this letter please contact Mr. Maffei at (973) 331-4906.
+
+Finally, you should know that this letter is not intended to be an all-inclusive list of the violations at your facility. It is your responsibility to ensure compliance with applicable laws and regulations administered by FDA. The specific violations noted in this letter and in the list of Inspectional Observations, Form FDA 483 issued at the closeout of the inspection may be symptomatic of serious problems in your firm's manufacturing and quality assurance systems. You should investigate and determine the causes of the violations and take prompt actions to correct the violations and bring your products into compliance.
+
+Sincerely yours,
+
+/S/
+
+Patrica L. Alcock
+
+Acting District Director
+
+New Jersey District Office
+
+-
+
+Page Last Updated: 07/08/2009
+
+Note: If you need help accessing information in different file formats, see
+Instructions for Downloading Viewers and Players
+.
+
+Language Assistance Available:
+EspaÃ±ol
+|
+ç¹é«ä¸­æ
+|
+Tiáº¿ng Viá»t
+|
+íêµ­ì´
+|
+Tagalog
+|
+Ð ÑÑÑÐºÐ¸Ð¹
+|
+Ø§ÙØ¹Ø±Ø¨ÙØ©
+|
+KreyÃ²l Ayisyen
+|
+FranÃ§ais
+|
+Polski
+|
+PortuguÃªs
+|
+Italiano
+|
+Deutsch
+|
+æ¥æ¬èª
+|
+ÙØ§Ø±Ø³Û
+|
+English
+
+Accessibility
+
+Contact FDA
+
+Careers
+
+FDA Basics
+
+FOIA
+
+No FEAR Act
+
+Site Map
+
+Nondiscrimination
+
+Website Policies
+
+U.S. Food and Drug Administration
+
+10903 New Hampshire Avenue
+
+Silver Spring, MD 20993
+
+Ph. 1-888-INFO-FDA (1-888-463-6332)
+
+Contact FDA
+
+For Government
+
+For Press
+
+Combination Products
+
+Advisory Committees
+
+Science & Research
+
+Regulatory Information
+
+Safety
+
+Emergency Preparedness
+
+International Programs
+
+News & Events
+
+Training and Continuing Education
+
+Inspections/Compliance
+
+State & Local Officials
+
+Consumers
+
+Industry
+
+Health Professionals
+
+FDA Archive
+
+Links on this page:

@@ -1,0 +1,392 @@
+Source: https://www.fda.gov/ICECI/EnforcementActions/WarningLetters/2013/ucm355015.htm (FDA page (fda.gov or archived copy))
+
+Inspections, Compliance, Enforcement, and Criminal Investigations
+
+Home
+
+Inspections, Compliance, Enforcement, and Criminal Investigations
+
+Compliance Actions and Activities
+
+Warning Letters
+
+2013
+
+Department of Health and Human Services
+Public Health Service
+Food and Drug Administration
+
+Denver District Office
+Building 20 - Denver Federal Center
+P.O. Box 25087
+Denver, Colorado 80225-0087
+TELEPHONE: 303-236-3000
+May 24, 2013
+
+WARNING LETTER
+
+VIA UPS Overnight
+
+Mr. Michael A. Mussallem
+Chairman & CEO
+Edwards Lifesciences, LLC
+One Edwards Way
+Irvine, CA 92614
+
+Ref: DEN-13-14-WL
+Dear
+Mr. Mussallem:
+
+During an inspection of your firm located at 12050 Lone Peak Parkway, Draper, UT on
+January 22 through February 22, 2013, an investigator from the United States Food and Drug Administration (FDA) determined that your firm manufactures medical devices used for cardiovascular surgical procedures, including the QuickDraw Venous Cannula, EndoClamp Aortic Catheter, IntraClude Intra-Aortic Occlusion device, ProPlege Peripheral Retrograde Cardioplegia device kit (PR9), arterial cannulae, venous cannulae, femoral cannulae, cardioplegia catheters, introducer sheaths, and components of the Sapien Transcatheter Heart Valve System
+.  Under section 201(h) of the Federal Food, Drug, and Cosmetic Act (the Act) [21 U.S.C. § 321(h)], these products are devices because they are intended for use in the diagnosis of disease or other conditions or in the cure, mitigation, treatment, or prevention of disease, or to affect the structure or any function of the body.
+
+The inspection revealed that these devices are adulterated within the meaning of section 501(h) of the Act [21 U.S.C. § 351(h)], in that the methods used in, or the facilities or controls used for, their manufacture, packing, storage, or installation are not in conformity with the current good manufacturing practice requirements of the Quality System regulation found at Title 21, Code of Federal Regulations (CFR), Part 820.
+
+We received responses from Paul R. (
+Rich) Lunsford, Corporate Vice President, Cardiac Surgery Systems, and Suzanne Carpenter, Senior Director of Quality, Cardiac Surgery Systems, dated March 15 and April 30, 2013 concerning our investigator’s observations noted on the Form FDA 483 (FDA 483), List of Inspectional Observations, which was issued to your firm. We address these responses below, in relation to each of the noted violations.
+These violations include, but are not limited to, the following:
+
+1.
+
+Failure to
+validate, with a high degree of assurance and approve according to established procedures, a process where the results cannot be fully verified by subsequent inspection and test, as required by 21 CFR 820.75(a).
+
+Specifically:
+
+a)
+
+You have not validated and approved the
+(b)(4)
+process used during the manufacture of QuickDraw (QD) Venous Cannulae.
+(b)(4)
+process were not shown to be adequately qualified or able to maintain required temperatures to consistently bond the segments properly. Since November 2010, your firm has received six complaints for QD Cannulae breaking during cardiac procedures, and, in four of those instances, a secondary surgical procedure was required to retrieve the broken portion of the device from the patients.
+
+Furthermore, your Product Risk Assessment,
+(b)(4)
+, stated that the
+(b)(4)
+had been unable to maintain the required processing temperatures since they were installed at the Draper, UT facility in October 2010. Complaint investigations concluded that the cause of the breakages was due to incomplete
+(b)(4)
+caused by oven temperatures being too low during processing.
+
+b)
+
+The Edwards Utah Packaging Validation, Aging Protocol (Document # 16459, Revision A, 3/17/11) states that all real time and accelerated aging studies for the
+(b)(4)
+pouches, which provide the sterile barrier for your Cardiac Surgery System (CSS) devices, will be conducted in accordance with ISO 11607-1-2006. However, the packaging validation was incomplete per the requirements of ISO 11607-1-2006, because seal width and peel-open characteristics had not been evaluated. These characteristics may affect aseptic opening and presentation.
+
+We have reviewed your responses dated March 15 and April 30, 2013. Regarding item 1a above, the adequacy of your response cannot be determined at this time. We found your March 15 response to be inadequate. In that response, you concluded that the QD Cannulae were breaking due to surgeons choosing to use a percutaneous insertion (not contraindicated by the instructions for use), and in spite of the complaint investigations concluding the bonds were breaking due to inadequate oven temperatures. Your April 30 response departed radically from the initial response, and stated that you had ceased manufacturing the QuickDraw Cannulae because the
+(b)(4)
+process was not fully validated and that new ovens and “other bonding process fixtures” were required. Because these corrective actions have not yet been completed, we cannot evaluate them at this time. We acknowledge that you have initiated a global recall of the QD Cannulae.
+
+Furthermore, your April 30 response stated that you have determined from your assessment that you require new ovens and other bonding fixtures in order to validate the process; however, you still submitted performance qualification, and process performance qualification reports (Doc. 38912) for the
+(b)(4)
+. We do not understand how this seemingly irrelevant data demonstrates the adequacy of your corrective actions. This same report was also submitted separately with your updated response to item 4a.
+
+Regarding item 1b, we cannot determine if your corrective actions will be satisfactory at this time. We acknowledge that you submitted a report for seal width and peel-open characteristic evaluations on vendor seals (chevrons and side seals) following the inspection. Your response also indicated that you would be evaluating other seal validation reports to confirm that all provisions of ISO 11607 had been met.
+Your April 30 update indicated that following the March 15 response, you subsequently identified additional types of seals that require additional validation. These validation activities have not yet been completed. We will assess whether all requirements of ISO 11607-1:2009 have been met successfully for all seal types during a future inspection. We also note that your response to this observation did not address the oversights that allowed the packaging validation protocol to be completed and approved, as meeting all the requirements of ISO 11607-1-2006, when all requirements had not been addressed.
+
+2.
+
+Failure to establish and maintain adequate procedures for corrective and preventive actions, as required by 21 CFR 820.100(a). For example:
+
+a.
+
+Failure to identify the action(s) needed to correct and prevent recurrence of nonconforming product and other quality problems (21 CFR 820.100(a)(3). Specifically:
+
+i.
+Your firm received complaint #CSS000804 on 11/4/2010 regarding a broken tip on a QuickDraw Venous Cannula. Although the complaint investigation confirmed the separation of the tip from the cannula, your firm failed to conduct an investigation to determine the cause of the product failure. Subsequently, your firm received an additional five complaints involving breakage of the QD Cannulae during use of the Cannulae from November 2010 – February 2013. Your complaint investigations confirmed the product failures and concluded the cause to be incomplete
+(b)(4)
+due to insufficient oven temperatures; however, your firm failed to implement appropriate corrective actions to correct and prevent breakage of the QD Cannulae
+
+ii.
+Your firm received complaint #CSS001296 on 1/18/2012 regarding improper occlusion during use of an EndoClamp Model EC1001. Your investigation confirmed that Edwards’ proctors were training surgeons to use a 1:1 ratio of inflation volume to diameter (of aorta) which is in conflict with the Instructions for Use (IFU), and the proctors were not utilizing the nomogram developed by Edwards and included with the EndoClamp Aortic Catheter Balloon Inflation Volume/Pressure Guidelines.
+
+Your “Results of Investigation” for this complaint, dated 4/9/2012 stated that between March 2009 and the date of the report, no other reports of occlusion difficulties had been received and that complaint #CSS001296 was an isolated incident. However, your complaint database listed an additional seven complaints for occlusion difficulties with the EndoClamp prior to the 4/9/2012 date of the complaint investigation. Although your firm received clearance to market a redesigned device in December 2011, you continue to distribute the EndoClamp device without addressing the occlusion difficulties.
+
+iii.
+Your firm has received multiple complaints regarding seals on finished product pouches, including “hazy” seals (Complaint #CSS001315, received 1/31/2012, for 50 pouches of Retroplegia Cannulae), open pouches, unsealed trays, and seals that were either difficult to peel open or which open too easily and ripped the pouch. These complaints were for pouch seals completed by Edwards Lifesciences.
+Your firm did not implement appropriate corrective actions to control the sealing process, to reduce variability in seal quality, or revise acceptance criteria for sealed pouches.
+
+b.
+
+Failure to investigate the cause of nonconformities relating to product, processes, and the quality system (21 CFR 820.100(a)(2)). For example:
+
+i.
+Between 9/27/2007 and 7/17/2012 your firm received 39 complaints for particulate contamination on various finished devices, including complaint #CSS001143 for a 9mm hair inside the sealed pouch of a Dual Stage Venous Cannula. This complaint was also filed as a Medical Device Report (MDR) due to the potential harm to the patient. Twenty-one additional nonconformance reports were initiated for particulate contamination during processing from 1/29/2009 to 9/27/2012. On 10/22/2012 you initiated CAPA
+(b)(4)
+which listed the “Proposed Root Cause” as “inspection is performed visually with an
+(b)(4)
+” and the corrective action was to add a
+(b)(4)
+to the inspection process. In addition, your acceptance criteria in Packaging Procedure #70523 allows for release of sterile pouches with particulates and also allows for release of sterile pouches with particulates embedded in the pouch seal. Your firm did not investigate to determine the source of the particulate matter.
+
+We have reviewed your March 15 and April 30 responses. Regarding item 2a-i, we cannot determine the adequacy of your corrective actions at this time. Your two responses identified completely different corrective actions regarding the QD Cannulae breakages in general. Your April 30 response to this specific item, referenced a change to the post-sterile testing and indicated an upcoming change to the IFU. We do not consider these responses to be adequate for the observation in light of the fact that you have also stated that the
+(b)(4)
+process must be validated and
+(b)(4)
+. We request that you explain the actions you are taking to improve your Corrective and Preventive Action (CAPA) system as a whole to ensure that appropriate actions are identified and implemented.
+
+Regarding item 2a-ii, please clarify how you will ensure that Edwards Lifesciences proctors, for all devices, are training physicians appropriately and in accordance with the device IFU to prevent a recurrence of the discrepancies noted above. The EndoClamp device was recalled in 2008 for balloon ruptures and again in 2009 for the same reason after the 2008 corrective actions were found to be ineffective. Because of this, we question whether these corrective actions were evaluated in conjunction with subsequent EndoClamp complaints when making the decision to continue distributing the EndoClamp device after receiving clearance for the redesigned IntraClude device in December 2011. As some of your actions are still in progress, per your April 30 response, we cannot evaluate the adequacy of the actions at this time.
+
+Regarding item 2a-iii, we have reviewed your March 15 and April 30 responses. We remain concerned that pouch seal visual acceptance criteria continue to include seals ranging from clear to “hazy whitish” and also that seals with embedded particulate may continue to be accepted. During the inspection, an employee of your firm acknowledged that seal breaches could be missed during visual inspection of “hazy” seals. Further, we note that Packaging Procedure #70523, Rev BA, dated 3/13/13, includes a requirement for seal pull-test samples at
+(b)(4)
+. (Note, you submitted Revision BB, dated 3/29/13 within the same April 30 response.) These pull-tests are to be performed with a
+(b)(4)
+. You have not provided any data demonstrating that the
+(b)(4)
+has been appropriately qualified for this purpose. (Your April 30 response indicated that the
+(b)(4)
+was found to be unacceptable for post-sterile tensile pull tests for the QuickDraw Cannulae.) You have not provided the rationale by which you determined that
+(b)(4)
+test at the
+(b)(4)
+were sufficient to demonstrate seal integrity for the entire packaging time. We will review data from seal pull-tests, and any additional data regarding pouch seals during a future inspection.
+
+Regarding 2b-i, we have reviewed your March 15 and April 30 responses. We cannot determine if your corrective actions are adequate at this time, as you have not yet identified the cause of the particulate contamination and stated that your investigation has not yet been completed. We remain concerned that Packaging Procedure #70523 continues to allow up to
+(b)(4)
+inside a sterile pouch even though you identified the risk of embolization of particulates with surgical devices. We acknowledge your planned additions/improvements to the packaging line; however, we will review all applicable equipment qualification records and other corrective actions during a future inspection.
+
+3.
+
+Failure of design validation to assure that devices conform to defined user needs and intended uses, as required by 21 CFR 820.30(g).
+
+Specifically, your firm manufactures the ProPlege Peripheral Retrograde Cardioplegia Device Kit (PR9), which includes the ProPlege device and an Introducer sheath (INTRORC). The kit is indicated for occlusion of the coronary sinus, delivery of cardioplegia solution, and monitoring of coronary sinus pressure during coronary bypass. The INTRORC Introducer sheath provides access to the central venous system to facilitate device and guidewire insertion. The ProPlege Instructions for use (IFU) (PN 66432, Revision D, 01/13) show that the INTRORC Introducer sheath can remain in the patient for up to 72 hours.
+
+Design control records revealed that your firm failed to validate the design of the INTRORC to demonstrate that it can maintain hemostasis for 72 hours. The design validation failed to evaluate the hemostasis valve on the INTRORC because design validation was conducted
+(b)(4)
+and the clinical procedure could not be replicated with that type of study.
+Since the INTRORC was released for distribution in October 2012, your firm has submitted at least 23 Medical Device Reports (MDRs) for blood leaks or events that “could result in significant blood loss.”
+
+During our inspection, your firm initiated CAPA
+(b)(4)
+, dated 1/25/13, to investigate the device failures. Your investigation found that the hemostasis valves on the introducers showed tearing at the corners of the valves and that the “Harm to Patient” was evaluated as “Major.”
+
+We have reviewed your March 15 and April 30 responses, and also acknowledge that you initiated a recall of the ProPlege Peripheral Retrograde Cardioplegia Device Kits (PR9) during the inspection. However, we cannot fully evaluate the adequacy of your response at this time because you did not provide any time frames for the systemic corrective actions you indicated for your Design Verification and Design Validation activities, and these corrective actions will have to be evaluated once completed. In addition, you have replaced the recalled INTRORC Introducer with the INTROCSC Introducer in the ProPlege kits. Based upon a previous recall of the INTROCSC Introducer, for dislodged hemostasis valves, your corrective actions resulted in manufacturing changes and required design verification. You have not provided information on whether you will you be reviewing the former INTROCSC corrective actions, design verification, and any other actions related to these changes to ensure that all activities were conducted adequately.
+
+Please clarify what your intentions are regarding the type of Introducer sheath you will be using in the PR9 kits in the future. From June 2012 to October 2012, you were using an Edwards’ manufactured introducer, INTROCSC, which was recalled for displaced valve disks causing leakage and for tip/sheath separation. In October 2012, you began using the INTRORC introducer sheath, manufactured by
+(b)(4)
+, in the ProPlege (PR9) kits, recalled as of January 2013 for leaking valves. Your response discusses the INTRORC, INTROCSC and IntroPA, and you have listed various corrective action activities for each type of introducer sheath. Without indicating which introducer you intend to use in the future, we cannot make a meaningful assessment at this time, and cannot consider your response to be adequate. Furthermore, your revised Design Input Requirements Document (DRD), #16187, dated 3/6/13, states “It is intended that the introducer sheath kits will be available
+(b)(4)
+devices.” If you intend to market the introducers as
+(b)(4)
+, you will need to obtain clearance prior to marketing the devices in this manner.
+
+4.
+
+Failure to establish adequate procedures for finished device acceptance to ensure that each production run, lot, or batch of finished devices meets acceptance criteria, as required by 21 CFR 820.80(d). For example:
+
+a.
+
+QuickDraw Cannulae Design Requirements Document (DRD) #14030 specifies that the
+(b)(4)
+must meet a pull-test of
+(b)(4)
+.” From the time Edwards Lifesciences began manufacturing QD Cannulae in October 2010 until June 2012, the acceptance criteria for the post-sterile tensile pull test was
+(b)(4)
+. In June 2012, the acceptance criteria was revised to match the design requirement of
+(b)(4)
+; however, you failed to revise the specification on the In-Process Quality Assurance (IPQA) document, used during manufacturing, and the incorrect specification
+(b)(4)
+continued to be used for post-sterile pull testing until October 2012 when the IPQA forms were updated. As a result of this discrepancy between the design requirements and your acceptance criteria, from October 2010 to October 2012, 13 lots of QuickDraw Cannulae (QD22 and QD25) were released when at least
+(b)(4)
+test samples failed to meet the
+(b)(4)
+design requirement.
+
+b.
+
+Your firm manufactures various cannulae, catheters, adapters, and suction devices that are coated with a Duraflo heparin solution;
+(b)(4)
+. Your firm failed to establish post-sterile finished product acceptance criteria for heparin surface deposition for each lot of product treated with the Duraflo coating.
+
+We have reviewed your responses and do not consider them to be adequate. Regarding item 4a, your March 15 response states that tensile pull strength testing during design validation, utilized an
+(b)(4)
+, and that routine post-sterile tensile pull strength testing utilized
+(b)(4)
+equipment and that the
+(b)(4)
+are significantly different. Your response included a mathematical formula to compare the
+(b)(4)
+and a statement that “When we transformed the post-sterile data…we confirmed that the process adequately
+(b)(4)
+of the cannulae, and all products meet specification.” We do not consider this to be acceptable due to the fact that your April 30 response acknowledged that the
+(b)(4)
+process is not validated. Furthermore, your evaluation, detailed in Technical Summary
+(b)(4)
+, QuickDraw Post-Sterile Tensile Testing Assessment, dated 2/13/2013, and included with your response, concluded that there were inconsistencies in the testing and data collection between the
+(b)(4)
+, and that “the recorded value from post sterile testing cannot be used to determine if the distributed product meets the
+(b)(4)
+requirement.”
+We do not understand, nor have you explained, why you would utilize
+(b)(4)
+different test methods for design validation testing and routine post-sterile testing.
+
+Until you have a validated test method to assure that finished products meet their predetermined specifications, we cannot determine whether your corrective actions are adequate regarding the manufacture of the QuickDraw Venous Cannulae. Based on your response, we cannot determine which test method you intend to use in the future. Specifically, your March 15 response included an Engineering Chance Request (ECR) #
+(b)(4)
+for
+(b)(4).
+You have also provided ECR
+(b)(4)
+for
+(b)(4)
+; however, QO
+(b)(4)
+details use of the
+(b)(4)
+test equipment. Please clarify which post-sterile pull-test method you intend to use in the future, both for the validation work you will be conducting and for routine post-sterile testing as the
+(b)(4)
+pieces of equipment do not provide comparable results.
+
+Furthermore, you have yet to implement a test to verify the integrity of the bonds between the wound wire and tecothane segments even though the Process FMEA for the QuickDraw Venous Cannulae (Models QD22 & QD25) identified a potential failure of the cannulae without detachment of the outer coat. Specifically, the tensile pull strength test could pass with the outer coat remaining intact, but the wound wire and tecothane segments could fail. This type of failure could result in sharp edges at the failed bond tearing the cannula.
+
+Regarding your corrective actions in response to Item 1a above, these cannot be adequately assessed by your firm or by the FDA until you have validated test methods in place which will yield meaningful results.
+
+Regarding item 4b, your March 15 response indicates that you will implement
+(b)(4)
+testing; however, this testing has not yet been initiated. We will review the analytical method validation during a future inspection. We do not find your response regarding the lack of stability testing for Duraflo coated devices to be acceptable. You have yet to conduct stability testing to demonstrate that the Duraflo coated products meet all acceptance requirements for heparin activity throughout the labeled shelf-life of the devices. See below for additional issues regarding Duraflo.
+
+5.
+Failure to ensure that sampling methods are based on a valid statistical rationale, are adequate for their intended use, and that the sampling plans are reviewed when changes occur, as required by 21 CFR 820.250(b). For example, during post-sterile tensile pull strength testing for QuickDraw Cannulae,
+(b)(4)
+cannulae are tested
+(b)(4)
+. You failed to demonstrate that this sample size,
+(b)(4)
+, is a valid statistical sample, the results of which will allow a reasonable conclusion about the conformance of the entire lot.
+
+We have reviewed your responses but cannot determine whether your corrective actions are acceptable at this time. In terms of the statistical sample, your response cited CAPA
+(b)(4)
+; however, our review of this document did not reveal any actions regarding sample size vs. lot size. The other document referenced in your response is your Statistical Techniques procedures, GSOP7.2.002 Rev. E. You have not provided any documentation regarding the statistical validity of your new sample size of
+(b)(4)
+.
+
+We also note that CAPA
+(b)(4)
+stated that the protocol used to assess the acceptability of the pull testing for the QD Cannulae when the site changed from Midvale to Draper had “incorrect analysis of the data.” CAPA
+(b)(4)
+also stated that there are
+(b)(4)
+additional products (not specified) which may have incorrect data analysis within the PPQ reports and which need to be addressed for similar concerns as with the QD Cannulae. You did not address these additional product reviews as part of your response, nor did you provide a time frame for completion of the review and any corrective/remedial actions that may be required.
+
+6.
+
+Failure to conduct adequate and complete risk analysis, as required by 21 CFR 820.30(g).
+
+The Process Failure Modes and Effects Analysis (pFMEA) for the QuickDraw Venous Cannulae, Models QD22 & QD25, document #14746 Rev. B., dated 6/18/2010, shows that the Risk Control Measure for
+(b)(4)
+.” A visual inspection of a
+(b)(4)
+process is not sufficient to assure that product meets specifications; the process must be validated.
+
+We have reviewed your responses and do not consider them to adequate. Your April 30 response indicates you have removed
+(b)(4)
+; however, our review of the pFMEA, # 14746 Rev. D (4/8/13), revealed that the process failure mode
+(b)(4)
+still lists the risk control measure as
+(b)(4)
+.” Other process failure modes, such as
+(b)(4)
+,” also continue to indicate the risk control measure as
+(b)(4)
+. We also noted that the “Risk Summary” section of pFMEA # 14746, Rev. D. states “Revision D of this document did not create any new risk control measures.” As such, we cannot conclude that your response is adequate due to the fact that the pFMEA document appears to conflict with the text of your response. Following our review of your March 15 and April 30 responses, and in conjunction with the fact that the QD Cannulae manufacturing process must be validated (per your April 30 response), we were unable to determine your exact actions in relation to risk analysis and cannot consider your response to be adequate.
+
+7.
+
+Failure to ensure that device packaging and shipping containers are designed and constructed to protect the devices from alteration or damage during the customary conditions of processing, storage, handling, and distribution, as required by 21 CFR 820.130.
+
+Specifically, your firm initiated CAPA
+(b)(4)
+(11/30/10) regarding damaged shipping containers for QuickDraw Venous Cannulae and VFEM Venous Femoral Cannulae following receipt of 11 complaints between July and September 2010 for damaged boxes and in some instances, damaged product. Investigation found that the complaints appeared to correlate to boxes containing fewer than five units. The corrective action, completed on 7/24/12 was deemed effective when no additional complaints were received in a monitoring period of March to September 2012; however, five additional complaints were received between October 2012 and January 2013 for damaged QD Venous Cannulae packaging. The damaged packaging resulted in damaged devices, in at least three of the five complaints.
+
+We have reviewed your March 15 and April 30 responses and do not consider them to be adequate. Your response indicates that all five complaints received for QD packaging involved the shelf box and indicated that Edwards Lifesciences considers damaged shelf cartons to be a separate issue from damaged shipping cartons. You have not provided information or evidence on how your firm determined that shipping cartons were not involved when they were not available for examination. Routine handing of shelf cartons should not result in crushed boxes, as reported in the complaints. In light of this, the corrective actions as specified in CAPA
+(b)(4)
+may not have been effective.
+
+Your response also states that the Instructions for Use direct hospital staff to inspect the device, including the package, prior to use, and any damage would be readily apparent. This fact does not alleviate your responsibility as the manufacturer to “ensure that device packaging and shipping containers are designed and constructed to protect the device from alteration or damage during the customary conditions of processing, storage, handling, and distribution” as is required by the regulations. Your conclusion that the complaints involved only the shelf boxes does not appear to be supported by verifiable documentation, and we do not consider your response to be acceptable at this time.
+
+Our inspection also revealed that
+a
+ll
+devices that contain Duraflo coating are adulterated under section 501(f)(1)(B) of the Act, 21 U.S.C. § 351(f)(1)(B), because your firm does not have an approved application for premarket approval (PMA) in effect pursuant to section 515(a) of the Act, 21 U.S.C. § 360e(a), or an approved application for an investigational device exemption under section 520(g) of the Act, 21 U.S.C. § 360j(g).  The device is also misbranded under section 502(o) the Act, 21 U.S.C. § 352(o), because your firm did not notify the agency of its intent to introduce the device into commercial distribution, as required by section 510(k) of the Act, 21 U.S.C. § 360(k).  For a device requiring premarket approval, the notification required by section 510(k) is deemed satisfied when a PMA is pending before the agency.  [21 CFR 807.81(b)]  The kind of information that your firm needs to submit in order to obtain approval or clearance for the device is described on the Internet at
+http://www.fda.gov/MedicalDevices/DeviceRegulationandGuidance/HowtoMarketYourDevice/default.htm
+. The FDA will evaluate the information that your firm submits and decide whether the product may be legally marketed.
+
+Although you have obtained premarket clearance for devices that use Duraflo coating, your firm has since modified the solvent used in the manufacturing process for devices with the Duraflo coating. This affects
+all
+the devices coated with the Duraflo coating, which include but are not limited to:
+
+K120162 /K123187 - Edwards Retrograde Coronary Sinus Cardioplegia Catheter, Retrograde Cardiopegia Catheter, and Retrograde Cardioplegia Cannula
+K120072 - Edwards Venous Drainage Cannula with Duraflo Coating
+K113741 /K123370 - Edwards EZ Glide Aortic Cannula, Aortic Perfusion Cannula with Duraflo Coating, Dispersion Aortic Perfusion Cannula
+K113595 / K123303/ K123198 (SE) - Edwards Fem-Flex, Fem-Flex II, Femtrak Femoral Access Cannula with Duraflo Coating
+K113459 - Edwards Anteplegia Catheter, Antegrade Cardioplegia Catheter Aortic Root Cannula, Antegrade Catheter with Duraflo Coating
+K113411 - Edwards Vent Catheters, Edward Vent Catheters with Duraflo Coating, Dispersion Aortic Perfusion Cannula
+K120780 - Edwards Proplege Peripheral Retrograde Cardioplegia Cannula
+
+The modification could significantly affect the safety or effectiveness of the device, therefore, these changes require a new premarket notification submission, as required by 21 CFR Part 807.81(a)(3)(i).
+
+FDA has noted nonconformances with section 502(t)(2) of the Act 21 USC 352 (t)(2), which are deficiencies pertaining to the Medical Device MDR Reporting (MDR) Regulation found at Title 21, Code of Federal Regulations (CFR), Part 803. These nonconformances include, but are not limited to the following:
+
+1.
+
+Failure of your firm to submit an MDR to FDA within 30 calendar days after the day that your firm received or otherwise became aware of information from any source, that reasonably suggests that a device that your firm markets has a malfunctioned and this device or a similar device that your firm markets would be likely to cause or contribute to a serious injury, if the malfunction were to recur, as required by 21 CFR 803.50(a)(2). For example, complaint #CSS001345 references a malfunction of your firm’s device. Such a malfunction is likely to cause or contribute to a death or serious injury if it were to recur. Because your firm did not rule out that the device did not malfunction within the 30 calendar day timeframe for submission of an MDR, an MDR should have been submitted to FDA no later than 30 calendar days of becoming aware of the referenced event.
+
+We reviewed your firm’s response dated March 15, 2013, and conclude that it appears to be adequate.Your firm submitted an MDR for complaint # CSS001345. The MDR was adequately submitted as a “malfunction” MDR and includes the results of your firm’s investigation, which noted that the device did not malfunction.
+
+If your firm wishes to submit MDR reports via electronic submission it can follow the directions stated at the following URL:
+
+http://www.fda.gov/ForIndustry/FDAeSubmitter/ucm107903.htm
+
+If your firm wishes to discuss MDR reportability criteria or to schedule further communications, it may contact the Reportability Review Team of the MDR Policy by email at
+ReportabilityReviewTeam@fda.hhs.gov
+.
+
+Your firm should take prompt action to correct the violations addressed in this letter.  Failure to promptly correct these violations may result in regulatory action being initiated by the FDA without further notice.  These actions include, but are not limited to, seizure, injunction, and civil money penalties.  Also, federal agencies may be advised of the issuance of Warning Letters about devices so that they may take this information into account when considering the award of contracts. Additionally, premarket approval applications for Class III devices to which the Quality System regulation violations are reasonably related will not be approved until the violations have been corrected.  Requests for Certificates to Foreign Governments will not be granted until the violations related to the subject devices have been corrected.
+
+Please notify this office in writing within fifteen business days from the date you receive this letter of the specific steps your firm has taken to correct the noted violations, as well as an explanation of how your firm plans to prevent these violations, or similar violations, from occurring again.  Include documentation of the corrections and/or corrective actions (including any systemic corrective actions) that your firm has taken.  If your firm’s planned corrections and/or corrective actions will occur over time, please include a timetable for implementation of those activities.  If corrections and/or corrective actions cannot be completed within fifteen business days, state the reason for the delay and the time within which these activities will be completed. Your firm’s response should be comprehensive and address all violations included in this Warning Letter.
+
+Your firm’s response should be sent to: U.S Food & Drug Administration, Denver District Office, DFC Bldg. 20, 6
+th
+Avenue & Kipling Street, P.O. Box 25087, Denver, CO 25087, Attn: Sarah A. Della Fave, Compliance Officer. If
+you have any questions about the contents of this letter, please contact Ms. Della Fave at
+303.236.3006.
+
+Finally, you should know that this letter is not intended to be an all-inclusive list of the violations at your firm’s facility.  It is your firm’s responsibility to ensure compliance with applicable laws and regulations administered by FDA.  The specific violations noted in this letter and in the Inspectional Observations, FDA 483, issued at the close of the inspection may be symptomatic of serious problems in your firm’s manufacturing and quality management systems.  Your firm should investigate and determine the causes of the violations, and take prompt actions to correct the violations and bring the products into compliance.
+
+Sincerely,
+/S/
+LaTonya M. Mitchell
+District Director
+
+cc:
+via UPS Overnight
+
+John P. McGrath, Ph.D.
+Corporate Vice President
+Edwards Lifesciences, LLC
+One Edwards Way
+Irvine, CA 92614
+
+Paul R. Lunsford
+General Manager
+Cardiac Surgery Systems
+Edwards Lifesciences, LLC
+12050 Lone Peak Parkway
+Draper, UT 84020
+
+Suzanne Carpenter
+Senior Director of Quality
+Cardiac Surgery Systems
+Edwards Lifesciences, LLC
+12050 Lone Peak Parkway
+Draper, UT 84020
+
+Close Out Letter
+
+Edwards Lifesciences, LLC - Close Out Letter 7/6/16
+
+More in
+2013

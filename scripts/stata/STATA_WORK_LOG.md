@@ -4,6 +4,16 @@ Running record of what was built, what was decided, and what is outstanding. New
 
 ---
 
+## Session 6 — November 29, 2026: day 0 = FDA posting date, event file rebuilt
+
+- New day 0: the date FDA posted the letter on fda.gov, now known for **208 of 214** letters (was 36), from scripts 28-29 (see tabs 'Posting and close-out dates', 'Inspection before letter' and 'Timeline summary' in the warning letter file). Robustness: `day0_pub` (earlier of 8-K and FDA posting, BUS 776), `day0_alt` (issue date).
+- `letter_event_dates_column5_2026-11-29.csv` (script 24) replaces the 2026-11-06 file; `00_master.do`, `01_events.do`, `04_event_grid.do` comment and README updated. `01_events.do` tested in batch: 208 letters with day 0, 128 of the 132 in the device universe (was 44 tier 1).
+- Timing (medians): inspection end to letter 125 days; letter to day 0 19 days; inspection end to day 0 153.5 days (the anticipation window, 194 letters); letter to close-out 535.5 days (110 closed).
+- Who goes first, 32 letters with an 8-K: 8-K before posting 23, same day 4, FDA first 5; 8-K median 9 days before posting. Replaces the Nov 6 "6 of 10". 53 letters still not searched for 8-Ks/6-Ks.
+- Not rerun: return steps 03-07 (CRSP not pulled; only iRhythm). `BUS814_8K_analysis_2026-11-06.do` left as sent to the chair (it still reads the Nov 6 file).
+- Methods note for Dr. Bochkay: with day 0 = posting, firms that announce first (23 of 32 with an 8-K) react before day 0; keep CAR[-30,-2] and `day0_pub` as robustness.
+- EIR FOIA request submitted 2026-11-29, FDA reference FDA-FOIA-2026-11525.
+
 ## Session 1h — November 6, 2026: event-date file rebuilt on column 5
 
 `scripts/24_build_letter_event_dates.py` now reads the 214 column 5 letters of the warning letter file, with its company and gvkey. New file: `data/processed/letter_event_dates_column5_2026-11-06.csv`; the old `letter_event_dates_2026-11-06.csv` is kept. `00_master.do` and `01_events.do` point to the new file. Not yet run in Stata.

@@ -1,0 +1,311 @@
+Source: https://www.fda.gov/ICECI/EnforcementActions/WarningLetters/2015/ucm457377.htm (FDA page (fda.gov or archived copy))
+
+Inspections, Compliance, Enforcement, and Criminal Investigations
+
+Home
+
+Inspections, Compliance, Enforcement, and Criminal Investigations
+
+Compliance Actions and Activities
+
+Warning Letters
+
+2015
+
+Department of Health and Human Services
+Public Health Service
+Food and Drug Administration
+
+Los Angeles District
+Pacific Region
+19701 Fairchild
+Irvine, CA 92612-2506
+
+Telephone:    949-608-2900
+FAX:    949-608-4415
+
+WARNING LETTER
+
+VIA UNITED PARCEL SERVICE
+SIGNATURE REQUIRED
+
+July 16, 2015
+
+WL #29-15
+James E. Corbett, CEO
+Alphatec Spine, Inc.
+5818 El Camino Real
+Carlsbad, California 92008
+
+Dear: Mr. Corbett:
+
+A United States Food and Drug Administration (FDA) investigator conducted an inspection of your firm, Alphatec Spine, Inc., located in Carlsbad, California, from February 4, 2015 to March 13, 2015. The investigator determined that Alphatec Spine, Inc. (hereafter referred to as “Alphatec Spine”) operates as a medical device manufacturer of sterile, pedicle screw implants and stainless steel instruments for use during the implant installation procedures. Under section 201(h) of the Federal Food, Drug, and Cosmetic Act (the Act), 21 U.S.C. § 321(h), these products are devices because they are intended for use in the diagnosis of disease or other conditions or in the cure, mitigation, treatment, or prevention of disease, or to affect the structure or any function of the body.
+
+This inspection revealed that these devices are adulterated within the meaning of section 501(h) of the Act, 21 U.S.C. § 321(h), in that the methods used in, or the facilities or controls used for, their manufacture, packing, storage, or installation are not in conformity with the current good manufacturing practice requirements of the Quality System regulation found at Title 21, Code of Federal Regulations (CFR), Part 820.
+
+We received written responses, dated April 2, 2015, April 30, 2015 and May 29, 2015 from
+Mr. Vernon Trimble, Vice President, Regulatory, Quality and Clinical Affairs, from Alphatec Spine Inc., concerning our investigator’s observations noted on the FDA-483, Inspectional Observations, which was issued to Mr. Michael J. Plunkett, Chief Operating Officer (COO). We addressed this response below, in relation to each of the noted violations. These violations include, but are not limited to, the following:
+
+Your firm failed to validate the design under actual or simulated use conditions, as required by 21 CFR 820.30(g). Specifically, Change Order (CO) number 09-196, release date May 18, 2009 through August 5, 2009, your firm implemented the launch of the Illico MIS Screw Extension (SE) System as part of the Design History File (DHF) number 07-021 per Validation Report number TR-419, “Design Validation and Simulated Use Lab for the Illico SE Posterior Fixation System,” Revision A. On November 17, 2011, per CO number
+(
+b)(4)
+, your firm released Part Number
+(
+b)(4)
+for use with Part Number
+(
+b)(4)
+(Illico Reduction Screw Extender). The
+(
+b)(4)
+design was not validated because Change Order number
+(
+b)(4)
+indicates that “Verification and validation is not required. All of the same mechanisms that have already been validated are being used” and this statement refers to Validation Report number TR-419. Your statement is not valid in that the
+(
+b)(4)
+design (Part Number
+(
+b)(4)
+) was not part of the design associated with Validation Report number TR-419. Furthermore, after the release of CO number
+(
+b)(4)
+, approximately 28 complaints reports were on file from approximately May 2013 to April 25, 2014, which were MDR reportable events.
+
+We reviewed your firm’s responses and the adequacy of your firm’s response cannot be determined at this time because your target completion date is June 13, 2015.
+
+Your firm failed to establish a design history file, as required by 21 CFR 820.30(j). Specifically, your firm’s
+(
+b)(4)
+(spinal implant device) was acquired from another medical device company on or about
+(
+b)(4)
+. Your firm has no design history file (DHF) for the
+(
+b)(4)
+prior to
+(
+b)(4)
+(i.e. Drawing number
+(
+b)(4)
+, Revision D) and there is only one (1) DHF record post
+(
+b)(4)
+(i.e. Drawing number
+(
+b)(4)
+-
+(
+b)(4)
+, Revision R, release date August 3, 2009). In addition, in the event your firm needs to conduct a failure investigation, implement a product recall or submit a MDR report for the
+(
+b)(4)
+, your firm will encounter gaps in the investigation/analysis in that the DHF which includes the device specifications would be unavailable for review.
+
+We reviewed your firm’s responses and the adequacy of your firm’s response cannot be determined at this time. Your April 30, 2015 response committed to provide an update by
+May 13, 2015 to include your firm’s internal procedures to prevent future occurrences when acquiring medical device assets in the future; and also documents and procedures such as your Quality Records, Device Master Record (DMR), Design History Files (DHF), drawings, specifications, procedures, recall information, complaint files, Medical Device Reports (MDR), Validation Reports, Verification Reports, etc… Your firm has not provided any of the documents and procedures mentioned above.
+
+Your firm failed to maintain a device history record, as required by 21 CFR 820.184. Specifically, your firm acquired the
+(
+b)(4)
+(spinal implant device) from another medical device company on or about
+(
+b)(4)
+. The only device history records (DHFs) your firm has on file are for Part Number
+(
+b)(4)
+–
+(
+b)(4)
+, Final Assembly,
+(
+b)(4)
+, Revision B/Catalog number
+(
+b)(4)
+are dated
+(
+b)(4)
+and
+(
+b)(4)
+and for Revision C of Part Number
+(
+b)(4)
+/Catalog Number
+(
+b)(4)
+are dated
+(
+b)(4)
+and
+(
+b)(4)
+. Also, post-acquisition of the
+(
+b)(4)
+device, the FDA was notified on
+(
+b)(4)
+of manufactured and distributed
+(b)(4)
+devices under a product recall. Your firm is responsible for conducting a failure investigation, implementing a procedure recall or submitting a MDR report, if necessary for the
+(
+b)(4)
+device. However, your firm’s lack of DHR’s would result in an inadequate failure investigation in that there would be a gap where the DHR data could be unavailable for review.
+
+We reviewed your firm’s responses and the adequacy of your firm’s response cannot be determined at this time. Your April 30, 2015 response committed to provide an update by
+May 13, 2015 to include your firm’s internal procedures to prevent future occurrences when acquiring medical device assets in the future; and also documents and procedures such as your Quality Records, Device Master Record (DMR), Design History Files (DHF), drawings, specifications, procedures, recall information, complaint files, Medical Device Reports (MDR), Validation Reports, Verification Reports, etc… Your firm has not provided any of the documents and procedures mentioned above.
+
+Your firm failed to adequately document corrective and preventive action activities and/or results, as required by 21 CFR 820.100(b). Specifically, your firm acquired the
+(
+b)(4)
+(spinal implant device) from another medical device company on or about
+(
+b)(4)
+. Previously, on
+(
+b)(4)
+, the
+(
+b)(4)
+device was recalled, however, your firm had no records of the recall/corrections and removals on file to include receipt and final disposition of the returned units under recall nor any records associated with what preventive actions were implemented to prevent recurrence of the problem.
+
+We reviewed your firm’s responses and the adequacy of your firm’s response cannot be determined at this time. Your April 30, 2015 response committed to provide an update by May 13, 2015 to include your firm’s internal procedures to prevent future occurrences when acquiring medical device assets in the future; and also documents and procedures such as your Quality Records, Device Master Record (DMR), Design History Files (DHF), drawings, specifications, procedures, recall information, complaint files, Medical Device Reports (MDR), Validation Reports, Verification Reports, etc… Your firm has not provided any of the documents and procedures mentioned above.
+
+Your firm failed to establish quality system procedures and instructions, as required by
+21 CFR 820.20(e). Specifically, your firm acquired the
+(
+b)(4)
+(spinal implant device) from another medical device company on or about
+(
+b)(4)
+. Your firm has no established procedures to ensure the quality system records associated with the acquired device to include device history records, drawings, specifications, procedures, etc., were received at the time of the acquisition.
+
+We reviewed your firm’s responses and the adequacy of your firm’s response cannot be determined at this time. Your April 30, 2015 response committed to provide an update by
+May 13, 2015 to include your firm’s internal procedures to prevent future occurrences when acquiring medical device assets in the future; and also documents and procedures such as your Quality Records, Device Master Record (DMR), Design History Files (DHF), drawings, specifications, procedures, recall information, complaint files, Medical Device Reports (MDR), Validation Reports, Verification Reports, etc… Your firm has not provided any of the documents and procedures mentioned above.
+
+Your firm failed to establish procedures for corrective and preventive actions, as required by
+21 CFR 820.100(a). For example,
+Your procedure number SOP-025, “Corrective and Preventive Action (CAPA) System”, Revision L, does not provide instructions or a linkage to an action or alert level for the
+(
+b)(4)
+complaint trending data, which is reviewed at the
+(
+b)(4)
+trend review meetings. Specifically, your firm’s
+(b)(4)
+complaint rate by product line is determined by the “
+(
+b)(4)
+” You firm determined the unit of display is in percentage. Your firm has not established an alert and or action level to meet the established threshold specified under Section 6.1.1 for procedure SOP-025. Your firm’s actions in Section 6.1.1 is “
+(
+b)(4)
+”
+Your procedure number SOP-025, “Corrective and Preventive Action (CAPA) System”, Revision L, is not specific in that the Frequency Table (frequency of the event occurrence) listed under section 6.2.1.1 does not provide a definition for the quantitative estimation formula associated with
+(
+b)(4)
+,
+(
+b)(4)
+,
+(
+b)(4)
+.
+
+We reviewed your firm’s response and concluded that it is not adequate. Your firm failed to conduct a retrospective review of all quality records such as health hazard evaluations, monthly trending reports and so forth, to ensure previous records meet the newly established action and alert levels.
+
+Your firm failed to establish procedures for design validation, as required by 21 CFR 820.30(g). Specifically, your firm’s procedure number PRO-000003, “Risk Management”, Revision F, is not defined in that Table 2 –
+(
+b)(4)
+.
+
+We reviewed your firm’s response and concluded that it is not adequate. Your firm failed to conduct a retrospective review of risk documents to determine, if the determined risk documents are adequate based on your newly revised procedures.
+
+Your firm failed to establish procedures for acceptance activities, as required by 21 CFR 820.80(a). Specifically, your procedure number QCP-042, “Supplied Material Inspection”, Revision J is not adequately defined in that Section 6.9.8.1 provides instructions, “
+(
+b)(4)
+.” However, your firm’s instructions do not define where on the
+(
+b)(4)
+(i.e. beginning, middle, end) to take the measurements. For example, your firm’s receipt of Part Number
+(
+b)(4)
+/Lot Number
+(
+b)(4)
+on
+(
+b)(4)
+, which is the
+(
+b)(4)
+stock for use in the machining/manufacturing of the your firm’s spinal implant devices, your instructions do not define where on the
+(
+b)(4)
+to take the measurements.
+
+We reviewed your firm’s responses and the adequacy of your firm’s response cannot be determined at this time. We reviewed Procedure Number QCP-042, “Supplied Material Inspection”, Section 6.9.8.2 and it now requires a
+(
+b)(4)
+and the results are documented in Form Number
+(
+b)(4)
+Form –
+(
+b)(4)
+QIR-Inventory/OSP Receipt. Our review of Form Number
+(
+b)(4)
+–
+(
+b)(4)
+, for lot numbers
+(
+b)(4)
+and
+(
+b)(4)
+is not adequate because your firm documented the test results of
+(
+b)(4)
+. We are unable to determine , if the inspector actually took all
+(
+b)(4)
+as required by Procedure Number QCP-042. Instead, we suggest that your procedure be revised to allow
+(
+b)(4)
+to be reported.
+
+Your firm should take prompt action to correct the violations addressed in this letter. Failure to promptly correct these violations may result in regulatory action being initiated by the FDA without further notice. These actions include, but are not limited to, seizure, injunction, and civil money penalties. Also, federal agencies may be advised of the issuance of Warning Letters about devices so that they may take this information into account when considering the award of contracts. Additionally, a premarket approval application for Class III devices to which the Quality System regulation violations are reasonably related will not be approved until the violations have been corrected. Request for Certificates to Foreign Governments will not be granted until the violations related to the subject devices have been corrected.
+
+Please notify this office in writing within fifteen business days from the date you receive this letter of the specific steps your firm has taken to correct the noted violations, as well as an explanation of how your firm plans to prevent these violations, or similar violations, form occurring again. Include documentation of the corrections and/or corrective actions (including any systemic corrective actions) that your firm has taken. If your firm’s planned corrections and/or corrective actions will occur over time, please include a timetable for implementation of those activities. If corrections and/or corrective actions cannot be completed within fifteen business days, state the reason for the delay and the time within which these activities will be completed. Your firm’s response should be comprehensive and address all violations included in this Warning Letter.
+
+Your response should be sent to:
+
+CAPT Daniel W. Cline
+Acting Director, Compliance Branch
+U.S. Food & Drug Administration
+19701 Fairchild
+Irvine, CA 92612-2506
+
+Finally, you should know that this letter is not intended to be an all-inclusive list of the violations at your firm’s facility. It is your firm’s responsibility to ensure compliance with applicable laws and regulations administered by FDA. The specific violations noted in this letter and in the Inspectional Observations, FDA 483, issued at the close of the inspection may be symptomatic serious problems in your firm’s manufacturing and quality management systems. Your firm should investigate and determine the causes of the violations, and take prompt action to correct the violations and bring the products into compliance.
+If If you have any questions about the content of this letter please contact: Ms. Mariza M. Jafary, Compliance Officer, at (949) 608-2977.
+
+Sincerely,
+/S/
+Alonza E. Cruse, Director
+Los Angeles District
+
+Cc:
+
+David M. Mazzera, Ph.D.
+California Department of Public Health
+Food and Drug Branch
+1500 Capitol Avenue MS 7602
+PO Box 997435
+Sacramento, California 95899-7435
+
+More in
+2015

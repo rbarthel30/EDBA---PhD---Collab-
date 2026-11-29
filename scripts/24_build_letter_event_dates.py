@@ -5,8 +5,11 @@
 #          (214 letters) with the candidate event dates for the Stata event
 #          study: letter issue date, first firm 8-K that mentions a warning
 #          letter, FDA posting date (where the FDA page records it reliably),
-#          and the first public date (day 0 = earlier of 8-K and FDA posting,
-#          as in BUS 776 A2). Rebuilt 2026-11-06: letter list, company and gvkey
+#          and the first public date (earlier of 8-K and FDA posting, as in
+#          BUS 776 A2). REBUILT 2026-11-29: post_date (day 0, the dissertation's
+#          main event date) now comes from script 28 for 208 of 214 letters, and
+#          the file carries FDA's own issue date, the inspection behind the letter
+#          (script 29) and the close-out date. Rebuilt 2026-11-06: letter list, company and gvkey
 #          now come from the warning letter file, not the 206-letter manifest
 #          (see warning_letter_sample_reconciliation_2026-11-06.xlsx).
 # Inputs:  data/processed/warning_letters_summary_by_year_2026-09-27.xlsx
@@ -73,8 +76,36 @@ def post_date(row):
              if pd.Timestamp(d) >= row.letter_date and (hh, mm) != ("00", "00")]
     return min(cands) if cands else pd.NaT
 
-man["post_date"] = man.apply(post_date, axis=1)
-man["post_searched"] = man.apply(lambda r: int(isinstance(r.html_file, str) and ("new URL scheme" in str(r.source) or r.source == "fda.gov (live)")), axis=1)
+man["post_date_page_stamp"] = man.apply(post_date, axis=1)     # the Nov 6 method, kept for comparison
+
+# Day 0 = FDA posting date from script 28 (tab 'Posting and close-out dates' of the
+# warning letter file): fda.gov tables (live and archived), FDA's 'posted' tag on the
+# old letter pages, the publish timestamp on newer pages; first archived copy only
+# as a flagged upper bound. Rebuilt 2026-11-29.
+import glob
+P = pd.read_csv(sorted(glob.glob(os.path.join(PROC, "letter_posting_closeout_dates_*.csv")))[-1], dtype=str)
+P["case_id"] = cid(P.case_id)
+P = P.set_index("case_id")
+man["post_date"] = pd.to_datetime(man.case_id.map(P.posted))
+man["post_source"] = man.case_id.map(P.posted_src).fillna("")
+man["post_upper_bound"] = man.post_source.str.startswith("first archived copy").astype(int)
+man["fda_issue_date"] = pd.to_datetime(man.case_id.map(P.fda_issue_date))
+man["closeout_date"] = pd.to_datetime(man.case_id.map(P.closeout_date))
+man["closeout_posted"] = pd.to_datetime(man.case_id.map(P.closeout_posted))
+man["closeout_status"] = man.case_id.map(P.closeout_src).fillna("")
+man["post_searched"] = 1          # every letter was searched by script 28
+# inspection behind the letter (script 29)
+T = pd.read_csv(sorted(glob.glob(os.path.join(PROC, "letter_inspection_timeline_*.csv")))[-1], dtype=str)
+T["case_id"] = cid(T.case_id)
+T = T.set_index("case_id")
+man["insp_start"] = pd.to_datetime(man.case_id.map(T.start))
+man["insp_end"] = pd.to_datetime(man.case_id.map(T.end))
+man["insp_outcome"] = man.case_id.map(T.outcome).fillna("")
+man["insp_tie"] = man.case_id.map(T.basis).fillna("None").str[:1].replace("N", "")
+man["insp_id"] = man.case_id.map(T.iid).fillna("").str.replace(r"\.0$", "", regex=True)
+# the letter's own date for the 8-K search window: FDA's issue date when it is earlier
+# than the Dashboard date (Ocular Therapeutix: the Dashboard dates the close-out)
+man["letter_date_search"] = man[["letter_date", "fda_issue_date"]].min(axis=1)
 
 # 8-Ks that mention a warning letter, linked to gvkey through CIK
 k = pd.read_csv(os.path.join(ROOT, "data", "processed", "8k_device_event_disclosures_2026-07-19.csv"))
@@ -97,8 +128,8 @@ man["k8_searched"] = [int(3841 <= s_ <= 3845 or 2833 <= s_ <= 2836) for s_ in ma
 
 def first_8k(row):
     g = k[(k.gvkey == row.gvkey) &
-          (k.file_date >= row.letter_date - pd.Timedelta(days=7)) &
-          (k.file_date <= row.letter_date + pd.Timedelta(days=90))]
+          (k.file_date >= row.letter_date_search - pd.Timedelta(days=7)) &
+          (k.file_date <= row.letter_date_search + pd.Timedelta(days=90))]
     if g.empty:
         return pd.Series({"k8_date": pd.NaT, "k8_items": None, "k8_url": None})
     g = g.sort_values("file_date").iloc[0]
@@ -143,11 +174,16 @@ man["post_lag_days"] = (man.post_date - man.letter_date).dt.days
 man = man.sort_values(["gvkey", "letter_date"])
 man["letter_seq"] = man.groupby("gvkey").cumcount() + 1   # 1 = firm's first letter in the project set
 
-cols = ["case_id", "gvkey", "company_name_compustat", "recipient_name_fda", "letter_date",
+man["insp_end_to_post_days"] = (man.post_date - man.insp_end).dt.days
+man["closeout_lag_days"] = (man.closeout_date - man.letter_date).dt.days
+cols = ["case_id", "gvkey", "company_name_compustat", "recipient_name_fda", "letter_date", "fda_issue_date",
         "letter_seq", "publicly_traded_in_letter_year", "k8_date", "k8_items", "k8_lag_days",
-        "post_date", "post_lag_days", "periodic_date", "periodic_form", "periodic_lag_days",
-        "first_public_date", "day0_source", "first_disclosure_date", "day0_tier", "source", "k8_url",
-        "sec_cik", "k8_searched", "post_searched", "periodic_searched"]
+        "post_date", "post_lag_days", "post_source", "post_upper_bound",
+        "periodic_date", "periodic_form", "periodic_lag_days",
+        "first_public_date", "day0_source", "first_disclosure_date", "day0_tier",
+        "insp_start", "insp_end", "insp_outcome", "insp_tie", "insp_id", "insp_end_to_post_days",
+        "closeout_date", "closeout_posted", "closeout_lag_days", "closeout_status",
+        "source", "k8_url", "sec_cik", "k8_searched", "post_searched", "periodic_searched"]
 out = man[cols]
 stamp = dt.date.today().isoformat()
 path = os.path.join(ROOT, "data", "processed", f"letter_event_dates_column5_{stamp}.csv")

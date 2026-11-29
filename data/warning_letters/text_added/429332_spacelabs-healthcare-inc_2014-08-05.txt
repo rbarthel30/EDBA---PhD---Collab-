@@ -1,0 +1,231 @@
+Source: https://www.fda.gov/ICECI/EnforcementActions/WarningLetters/2014/ucm408746.htm (FDA page (fda.gov or archived copy))
+
+Inspections, Compliance, Enforcement, and Criminal Investigations
+
+Home
+
+Inspections, Compliance, Enforcement, and Criminal Investigations
+
+Compliance Actions and Activities
+
+Warning Letters
+
+2014
+
+Department of Health and Human Services
+Public Health Service
+Food and Drug Administration
+
+Seattle District
+Pacific Region
+22215 26
+th
+Ave SE, Suite 210
+Bothell, WA 98021
+
+Telephone:      425-302-0340
+FAX:    425-302-0402
+August 11, 2014
+
+OVERNIGHT DELIVERY
+SIGNATURE REQUIRED
+
+In reply refer to Warning Letter SEA 14-16
+
+Chee-Cheong N. Ong, President
+Spacelabs Healthcare, Inc.
+35301 SE Center Street
+Snoqualmie, Washington 98065
+
+AMENDED WARNING LETTER
+
+Dear Mr. Ong:
+
+We are amending our Warning Letter of August 5, 2014, to correct a typographical error regarding the date your initial certification by a consultant is requested and are re-issuing the letter with an August 11, 2014, date. Your expected date of response is now extended fifteen working days from your receipt of this letter.
+
+During an inspection of your firm located in Snoqualmie, Washington, on February 12, 2014, through April 2, 2014, investigators from the United States Food and Drug Administration (FDA) determined that your firm manufactures patient monitoring devices, including, but not limited to, the Qube compact monitor, Ultraview SL (UVSL) Command Module, UVSL Bedside Monitor, Élance Central Station, Digital Telemetry Transmitters, Compact Monitors, and Command Modules. Under section 201(h) of the Federal Food, Drug, and Cosmetic Act (the Act), 21 U.S.C. § 321(h), these products are devices because they are intended for use in the diagnosis of disease or other conditions or in the cure, mitigation, treatment or prevention of disease, or to affect the structure or any function of the body.
+
+This inspection revealed that these devices are adulterated within the meaning of section 501(h) of the Act, 21 U.S.C. § 351(h), in that the methods used in, or the facilities or controls used for, their manufacture, packing, storage, or installation are not in conformity with the current good manufacturing practice requirements of the Quality System regulation found at Title 21, Code of Federal Regulations (CFR), Part 820. We received a response from you and Leslie Honda, Vice President QA/RA dated April 23, 2014, concerning our investigator’s observations noted on the Form FDA 483, List of Inspectional Observations, that was issued to you. We address this response below, in relation to each of the noted violations. We have also received your monthly updates dated May 23, 2014, June 23, 2014, and July 23, 2014. These updates will be considered along with any other written material provided in response to the violations listed in this letter.
+
+Your firm’s violations include, but are not limited to, the following:
+
+1.    Failure to establish and maintain procedures for implementing corrective and preventive action (CAPA), as required by 21 CFR 820.100(a).
+
+a.    Your firm failed to implement corrective and preventive actions needed to correct and prevent identified quality problems. Specifically, several CAPAs identify corrective actions but were closed without implementation of the corrective actions.  For example:
+
+i.
+Your firm opened CAPA 31920 on July 22, 2013, to address the shipment of an outdated version of Élance Central software.  Your firm’s root cause investigation determined the ECO did not address which version of the software to scrap, and that the latest version of the software was not checked prior to shipment. Your firm identified the following corrective and preventive action plan,
+(b)(4)
+CAPA 31920 was closed on September 9, 2013, even though the action plan was not implemented.
+
+ii.
+Your firm opened CAPA 24340 on January 29, 2013, to address ICS G2 units that were released when they were covered by a stop ship that was intended to prevent their shipment.  In CAPA 24340, your firm documented that a
+(b)(4)
+.” Your firm opened the follow-up CAPA 24356 on January 29, 2013, but then closed it without further corrective actions on February 1, 2013, because it was documented as a duplicate of CAPA 24340.  CAPA 24340 was closed on October 2, 2013, and documented as effective, even though your firm did not make changes to the stop/ship purge process to prevent the issue from reoccurring.
+
+b.    Your firm failed to verify or validate its corrective and preventive action to ensure such action is effective and does not adversely affect the finished device. For example, CAPA 31363 was opened on July 8, 2013, to address language bill of materials (BOMs), which called for a previous version of Elance software to be installed on monitors instead of the latest software version.  Your firm documented several corrective and preventive actions including the requirement to add the software to the bill of materials with the engineering change order (ECO) PR034750.  Under your firm’s confirmation of results section, your firm states “PR034750 has been implemented” as its verification and validation of effectiveness results, but your firm does not document how it verified or validated the actions to ensure that the actions were effective.  Your firm later updated its corrective actions to require the deletion of bedside software from Elance language bill of materials. Under “Was the plan effective?” your firm states “yes” without documenting activities performed for verification or validation of effectiveness.
+
+Your firm’s response is not adequate.  Your response indicated your firm revised its CAPA process and is implementing a CAPA management system to support the changes. Your firm plans to provide training to personnel on several revised procedures and to conduct a retrospective review of closed CAPAs. Your firm has not explained how its new CAPA system will ensure that follow-up CAPAs are documented and tracked to allow for proper processing.  Your firm has not submitted an update to or implementation plan for CAPA 24340 or your firm’s plan for verifying or validating the effectiveness of its corrective actions for CAPA 31363. Your firm should complete the remaining corrective and preventive actions and submit evidence of implementation. We note that these violations have been observed previously during FDA inspections.
+
+2.
+
+Failure to establish and maintain procedures to control product that does not conform to specified requirements, as required by 21 CFR 820.90(a). For example, your firm’s procedure,
+Receiving Inspection – Verification Process
+, 057 0042-01, Rev. B, states that your firm should “create an NMR (as required) for parts and materials that do not conform to the requirements.”  Your firm failed to open a Nonconforming Materials Record (NMR) to address lots of the Qube docking station enclosure component, part 437-5112-02, received on February 19, 2014, and March 17, 2014, which failed to meet incoming acceptance requirements.  For inspection record 81095, dated February 19, 2014, your firm documented specification #2 as
+(b)(4)
+, and recorded a measured value of
+(b)(4)
+.  For inspection record 83848, dated March 17, 2014, your firm documented specification #1 as
+(b)(4)
+, and recorded a measured value of
+(b)(4)
+.  These out-of-specification components were accepted and no NMR was opened.
+
+The adequacy of your firm’s response cannot be determined at this time.  Your firm provided a description of its corrective actions, including the quarantine of parts to allow for inspection prior to release, a retrospective review of inspection records, personnel training, and updates to the quality tracking system to automate acceptance and rejection fields to reduce manual error. However, evidence of implementation of these corrective actions was not provided for review.
+
+3.
+
+Failure to establish and maintain procedures for receiving, reviewing, and evaluating complaints by a formally designated unit, as required by 21 CFR 820.198(a). For example, your firm failed to follow its procedure,
+Complaint Handling
+, 1100-0012, Rev. K, which defines a complaint as “any written, electronic, or oral communication that alleges deficiencies related to the identity, quality, durability, reliability, safety, effectiveness, or performance of a device after it is released for distribution” and requires that a complaint be entered into an electronic database as a complaint record.  Your firm failed to initiate a complaint record for service calls including, but not limited to: CA822459 on April 23, 2013; CA831398 on September 25, 2013; and CA833691 on November 4, 2013.  CA822459 was for three 91496 modules that would not boot up after a software change.  CA831398 was for a neurology monitor with a non-volatile random access memory failure.  CA833691 was for a monitor that would not power on.
+
+The adequacy of your firm’s response cannot be determined at this time. Your firm has entered CA822459, CA831398, CA833691, and other service records into the complaints system. Your firm plans to complete a retrospective review of service calls to determine if they are complaints and to provide training to field personnel regarding the revised complaint handling process.  However, evidence of implementation of these corrective actions was not provided for review. We note that these violations have been observed previously during FDA inspections.
+
+4.
+
+Failure to review and evaluate all complaints to determine whether an investigation is necessary, as required by 21 CFR 820.198(b). For example, your firm failed to evaluate several complaints to determine whether an investigation was necessary including Complaint 16082 from September 21, 2012; Complaint 23659 from January 16, 2013; and Complaint 24469 from January 30, 2013.  Complaint 16082 involved lead wires breaking on hardware monitors.  Complaint 23659 involved the lack of battery power in an unplugged device.  Complaint 24469 involved a power surge issue.  None of these complaints had an evaluation subtask opened to document the determination of whether an investigation was needed, and your firm did not perform such investigations.
+
+The adequacy of your firm’s response cannot be determined at this time. Your firm has updated its complaint investigation process to require proper assessment of whether an investigation is needed for a complaint, regardless of origin.  Your firm plans to provide training to field personnel regarding the revised complaint handling process and to perform a retrospective review of complaint records originating from service calls to verify that an appropriate complaint investigation was performed. However, evidence of implementation of these corrective actions was not provided for review.
+
+5.    Failure to inspect, test, or otherwise verify incoming product as conforming to specified requirements, as required by 21 CFR 820.80(b). For example, your firm’s document,
+Standard for ECG Leadwires
+, 062-1395-00, Rev. G, has the following requirement: “
+(b)(4)
+.” Your firm does not perform receiving acceptance activities on supplied leadwires to verify that the received components meet this specified requirement.
+
+Your firm’s response is not adequate. Your firm states that
+(b)(4)
+is not an issue with single conductor wires, such as the ones used in your firm’s ECG leadwires. Your firm plans to update
+Standard for ECG Leadwires
+, 062-1395-00, to Revision J to clarify when to apply the
+(b)(4)
+requirement. Your firm also plans to provide training to personnel on revised
+Engineering Drawings, Documents, and Software
+, 057-0018-00, Rev. K. A review of specification documents was reportedly performed to determine and address any requirements that your firm’s suppliers should meet. Your firm issued engineering change orders (ECO) to resolve the identified conflicting requirements and notify suppliers. ECO PR037311 identifies these changes as design changes, but it does not identify design control activities that were implemented to make these changes.  Your firm should also review its supplied materials to determine whether there are other materials with specifications for which your firm should be performing receiving acceptance activities. Your firm should complete the remaining corrective and preventive actions and submit evidence of implementation.
+
+6.
+
+Failure to establish and maintain procedures for validating the device design to ensure that devices conform to defined user needs and intended uses, as required by 21 CFR 820.30(g). For example, your firm’s software validation testing for the Qube compact monitor (part number 91390) was conducted according to
+Design Validation Plan
+91390 Salish Compact Monitor
+,819-0011-00, Rev. A, for the English and foreign language packs.  There were multiple test case failures, yet your firm reported in
+Design Validation Report
+, 816-0099-02, that “the test results showed the product is acceptable and it meets the user requirements for patient monitoring.”  Failures include, but are not limited to:
+(b)(4)
+out of
+(b)(4)
+test case failures for Level 0 Alarm (Suite 80) in the Czech language on January 26, 2012;
+(b)(4)
+out of
+(b)(4)
+failures for Level 0 Admit Patient (ADT) (suite 78) in the Polish language on January 12, 2012; and
+(b)(4)
+out of
+(b)(4)
+failures for Level 0 Alarm (Suite 80) in the Portuguese Brazilian language on January 24, 2012.  The Qube compact monitor device was released for general distribution on June 18, 2012.
+
+Your firm’s response is not adequate. Your firm revised
+Design Controls
+, 1100-006, to Revision F to include a requirement that the validation protocol define expected results and acceptance criteria, including the criteria to pass or fail an activity.  Your firm plans to provide training to appropriate personnel on the revised procedure. Your firm plans to perform a retrospective review of its patient monitoring design projects to confirm that change requests are accepted prior to product release and do not include non-conformances against product requirements.  Your firm did not submit a current adequate validation for the software cited for the Qube compact monitor.  Additionally, your firm should complete and submit evidence of implementation of its corrective and preventive actions.
+
+7.    Failure to establish and maintain procedures for verifying the device design to confirm that the design output meets the design input requirements, as required by 21 CFR 820.30(f).  For example:
+
+a.
+
+The Products Requirement Document (PRD) #55 in the
+Requirement Traceability Report for: Compact Monitor 3.01.00 Release
+,810-0059-00, Rev. B, requires that the Qube device “MUST: allow the following modules to be used with the
+(b)(4)
+.” Despite this requirement, your firm had to open change request (CR) 1949 for a display issue while testing with the capnography module (91517).  It was rejected with the comment, “currently 91517 and 91518 are not compatible with compact monitor.” Your firm did not conduct testing to verify Qube compact monitor compatibility with the capnography module (91517) and the multigas module (91518) per PRD #55.
+
+b.
+
+The Products Requirement Document (PRD) #372 in the
+Requirement Traceability Report for: Compact Monitor 3.01.00 Release
+,810-0059-00, Rev. B,requires that the Qube device “MUST: display
+(b)(4)
+.”  Your firm's
+Traceability Report
+, 823-0400-00, Rev. B, identifies test case 8075 as the verification of this requirement.  Although test case 8075 does not include clinical user testing, which was required in the specification, the test case was completed on January 11, 2012, documented as passing, and no other verification activities were performed that included user testing to this requirement.
+
+The adequacy of your firm’s response cannot be determined at this time.  Your firm revised Qube PRD #55 to explicitly state these two modules are not supported for the Qube monitor. Your firm also revised its design control process,
+New Product Development
+, 1100-005, to Revision K to require the use of a design trace matrix. Your firm revised
+Design Controls
+, 1100-006, to Revision F to specify that in addition to being objectively verifiable, design inputs must be clear, unambiguous, and non-contradictory.  Your firm plans to conduct training for personnel regarding these revised procedures and to perform a retrospective review of its currently marketed patient monitoring products in order to apply the design trace matrix to these products.  Your firm revised PRD #372 and performed design verification testing. Evidence of the remaining corrective and preventive actions should be provided upon implementation. We note that these violations have been observed previously during FDA inspections.
+
+Our inspection also revealed that these devices are misbranded under section 502(t)(2) of the Act, 21 U.S.C. § 352(t)(2), in that your firm failed or refused to furnish material or information respecting the devices that is required by or under section 519 of the Act, 21 U.S.C. § 360i, and 21 CFR Part 803, Medical Device Reporting (MDR) regulation. Significant deviations include, but are not limited to, the following:
+
+8.
+
+Failure to report to FDA no later than 30 calendar days after the day your firm received or otherwise became aware of information, from any source, that reasonably suggests a device that your firm markets may have caused or contributed to a death or serious injury, as required by 21 CFR 803.50(a)(1). For example, the information included in Complaint 9117, dated May 7, 2012, reasonably suggests that a malfunction (Monitor Loader failure) of your firm’s ICS G2 Telemetry system may have caused or contributed to a patient death, and an MDR should have been submitted to FDA within the 30 calendar day timeframe.
+
+Your firm’s response is adequate. Your firm’s updated MDR reportability process includes evaluating all available information to determine whether the device caused or contributed to an event, as assessing reportability when we cannot rule out that the device caused or contributed to a death.  Your firm conducted a retrospective review of complaints and determined that two complaints met the criteria for reportability.
+
+9.    Failure to develop, maintain, and implement written MDR procedures, as required by 21 CFR 803.17.  For example, a review of your firm’s MDR procedure, Medical Device Reporting/Vigilance Reporting, 057-0022-02, Rev. E, revealed the following issues:
+
+a.    There is no evidence that your firm’s MDR procedure has been implemented.  For example, there is no effective date for the procedure.
+b.    The procedure does not establish internal systems that provide for timely and effective identification, communication, and evaluation of events that may be subject to MDR requirements. For example:
+
+i.
+The procedure omits the definition of the term “MDR reportable event,” found in 21 CFR 803.3.  The exclusion of this term may lead your firm to make an incorrect reportability decision when evaluating a complaint that may meet the criteria for reporting under 21 CFR 803.50(a).
+
+c.    The procedure does not describe how your firm will address documentation and record-keeping requirements, including:
+
+i.
+Documentation of adverse event related information maintained as MDR event files.
+
+ii.
+Information that was evaluated to determine if an event was reportable.
+
+iii.
+Documentation of the deliberations and decision-making processes used to determine if a device-related death, serious injury, or malfunction was or was not reportable.
+
+iv.
+Systems that ensure access to information that facilitates timely follow-up and inspection by FDA.
+
+The eMDR Final Rule requiring manufacturers and importers to submit electronic Medical Device Reports (eMDRs) to FDA was published on February 13, 2014.  The requirements of this final rule will take effect on August 14, 2015.  If your firm is not currently submitting reports electronically, we encourage you to visit the following web link for additional information about the electronic reporting requirements:
+
+http://www.fda.gov/ForIndustry/FDAeSubmitter/ucm107903.htm
+
+If your firm wishes to discuss MDR reportability criteria or to schedule further communications, you may contact the Reportability Review Team by email at
+ReportabilityReviewTeam@fda.hhs.gov
+.
+
+Your firm should take prompt action to correct the violations addressed in this letter. Failure to promptly correct these violations may result in regulatory action being initiated by the FDA without further notice. These actions include, but are not limited to, seizure, injunction, and civil money penalties. Also, federal agencies may be advised of the issuance of Warning Letters about devices so that they may take this information into account when considering the award of contracts. Additionally, premarket approval applications for Class III devices to which the Quality System regulation violations are reasonably related will not be approved until the violations have been corrected. Requests for Certificates to Foreign Governments will not be granted until the violations related to the subject devices have been corrected.
+
+We are requesting that you submit to this office on the schedule below, certification by an outside expert consultant that he/she has conducted an audit of your establishment’s manufacturing and quality assurance systems relative to the requirements of the device QS regulation (21 CFR Part 820). You should also submit a copy of the consultant’s report, and certification by your establishment’s Chief Executive Officer (if other than yourself) that he or she has reviewed the consultant’s report and that your establishment has initiated or completed all corrections called for in the report. The initial certifications of audit and corrections and subsequent certifications of updated audits and corrections (if required) should be submitted to this office by the following dates:
+
+Initial certifications by consultant and establishment – January 4, 2015
+Subsequent certifications – August 4, 2015 and August 4, 2016
+
+Please notify this office in writing within fifteen business days from the date you receive this letter of the specific steps your firm has taken to correct the noted violations, as well as an explanation of how your firm plans to prevent these violations, or similar violations, from occurring again. Include documentation of the corrections and/or corrective actions (which must address systemic problems) that your firm has taken. If your firm’s planned corrections and/or corrective actions will occur over time, please include a timetable for implementation of those activities. If corrections and/or corrective actions cannot be completed within fifteen business days, state the reason for the delay and the time within which these activities will be completed. Your firm’s response should be comprehensive and address all violations included in this Warning Letter.
+
+Please submit your response to Jessica L. Kocian, Compliance Officer, 22215 26
+th
+Avenue SE, Suite 210, Bothell, Washington 98021. If you have questions regarding any issue in this letter, please contact Jessica Kocian at (425) 302-0444.
+
+Finally, you should know that this letter is not intended to be an all-inclusive list of the violations at your firm’s facility.  It is your firm’s responsibility to ensure compliance with applicable laws and regulations administered by FDA.  The specific violations noted in this letter and in the Inspectional Observations, FDA 483, issued at the close of the inspection may be symptomatic of serious problems in your firm’s manufacturing and quality management systems.  Your firm should investigate and determine the causes of the violations, and take prompt actions to correct the violations and bring the products into compliance.
+
+Sincerely,
+/S/
+Miriam R. Burbach
+District Director
+
+cc: Deepak Chopra, CEO and President
+OSI Systems, Inc.
+12525 Chadron Avenue
+Hawthorne, California 90250
+
+More in
+2014

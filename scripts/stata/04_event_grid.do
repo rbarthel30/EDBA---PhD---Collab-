@@ -11,7 +11,7 @@
 *          10-Q/10-K dates) or "alt" (letter issue date, all letters).
 * =============================================================
 
-local day0version "main"     // "main" = 8-K/FDA posting (tier 1); "ext" = adds 10-Q/10-K (tier 2); "alt" = letter issue date
+local day0version "main"     // "main" = FDA posting date; "pub" = earlier of 8-K and FDA posting; "ext" = adds 10-Q/10-K; "alt" = letter issue date
 
 use "$WORK/events.dta", clear
 keep if in_universe == 1

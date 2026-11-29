@@ -1,0 +1,146 @@
+Source: https://www.fda.gov/ICECI/EnforcementActions/WarningLetters/2015/ucm443561.htm (FDA page (fda.gov or archived copy))
+
+Inspections, Compliance, Enforcement, and Criminal Investigations
+
+Home
+
+Inspections, Compliance, Enforcement, and Criminal Investigations
+
+Compliance Actions and Activities
+
+Warning Letters
+
+2015
+
+Department of Health and Human Services
+Public Health Service
+Food and Drug Administration
+
+Seattle District
+Pacific Region
+22215 26
+th
+Avenue SE, Suite 210
+Bothell, WA 98021
+
+Telephone:      425-302-0340
+FAX:               425-302-0402
+
+April 10, 2015
+
+OVERNIGHT DELIVERY
+SIGNATURE REQUIRED
+In reply, refer to Warning Letter SEA 15-13
+James B. Hawkins, Chief Executive Officer
+Natus Medical Incorporated
+1501 Industrial Road
+San Carlos, California 94070
+
+WARNING LETTER
+Dear Mr. Hawkins:
+
+During an inspection of your firm located in Seattle, Washington on August 19, 2014, through September 10, 2014, investigators from the United States Food and Drug Administration (FDA) determined that your firm manufactures Natus neoB
+lue LED Phototherapy (neoBLUE) devices, which include the neoBLUE, neoBLUE 2 (with and without timer), and neoBLUE 3 systems. Under section 201(h) of the Federal Food, Drug, and Cosmetic Act (the Act), 21 U.S.C. § 321(h), these products are devices because they are intended for use in the diagnosis of disease or other conditions or in the cure, mitigation, treatment, or prevention of disease, or to affect the structure or any function of the body.
+This inspection revealed that these devices are adulterated within the meaning of section 501(h) of the Act, 21 U.S.C. § 351(h), in that the methods used in, or the facilities or controls used for, their manufacture, packing, storage, or installation are not in conformity with the current good manufacturing practice requirements of the Quality System regulation found at Title 21, Code of Federal Regulations (CFR), Part 820. We received a response from Glen D. Reule, Senior Director of Global Operations, and Stephen C. Hesler, Director of Quality Assurance and Regulatory Affairs, dated October 1, 2014, concerning our investigators’ observations noted on the Form FDA 483 (FDA 483), List of Inspectional Observations, which was issued to your firm.  We also received follow-up responses from your firm dated December 1, 2014, and December 30, 2014. We address the October 1, 2014, response below, in relation to each of the noted violations.
+
+These violations include, but are not limited to the following:
+
+1.    Failure to establish and maintain procedures for verifying the device design to confirm that the design output meets the design input requirements, as required by 21 CFR 820.30(f).
+For example, Engineering Specification, ES-000016, Rev. E, for the neoBLUE 2 system requires irradiance parameters of 12 to 15 μW/cm
+2
+/nm at the low setting and 30 to 35 μW/cm
+2
+/nm at the high setting, at a twelve inch distance from the light enclosure. Replacement LED Board Kits, part number (p/n) 001840, were manufactured for the neoBLUE 2 system with a LED board, p/n 040869, containing a higher intensity
+(b)(4)
+LED after Engineering Change Order (ECO) 10967 was released on November 22, 2011. ECO 10967 for Replacement Board Kits demonstrated irradiance parameters with median values of
+(b)(4)
+μW/cm
+2
+/nm at the low setting and
+(b)(4)
+μW/cm
+2
+/nm at the high setting at a twelve inch distance from the light enclosure, exceeding the irradiance parameters established in Engineering Specification, ES-000016, Rev. E.
+We reviewed your firm’s response and conclude that it is not adequate.
+Your firm’s response states the root cause is the lack of an engineering review checklist. Implementation of this checklist may help your firm conduct verification activities; however, it does not ensure that design outputs meet design inputs when verification is conducted. Your firm’s response described that with the higher intensity LED the same irradiance could be achieved by increasing the distance between the light and the patient. However, your firm’s design input defined irradiance parameters at high and low settings with intensity values at a twelve inch distance; therefore, your firm’s design outputs must meet intensity values at the same twelve inch distance.
+
+2.    Failure to establish and maintain procedures for the identification, documentation, validation or where appropriate verification, review, and approval of design changes before their implementation, as required by 21 CFR 820.30(i).
+For example, your firm requires validation of significant design changes within Product Development Procedure, QMS-000075, Rev. C; however, your firm had not established a validation plan, including methods, conditions of tests, and acceptance criteria before implementation of the neoBLUE 2 Replacement LED Board Kit design change including the higher intensity
+(b)(4)
+LED. Your firm conducted validation testing in ECO 10967 without an established validation plan, and then provided results of validation testing to customers through Technical Bulletin, Revision A (p/n 008353) after ECO 10967 was released on November 22, 2011.
+We reviewed your firm’s response and conclude that it is not adequate, as it does not identify corrective actions that would prevent recurrence of design control failures. An engineering review checklist may facilitate the determination of a significant design change and proper verification activities; however, proper verification activities were already mandated in your firm’s Product Development Procedure, QMS-000075, Rev. C, and were not conducted.
+
+Your firm’s response also does not identify why the change in light intensity was not identified as a significant design change. Your firm’s response states that the lack of an engineering review checklist allowed for ECO 10967 to be reviewed and approved as a simple component change and not a significant design change requiring proper design verification activities. However, your firm’s Design Change Procedure, QMS-000011, Rev. B, states that both Quality Assurance/Regulatory Affairs (QA/RA) and Engineering, at a minimum, are responsible for determining if a design change is a significant design change and it is unclear why QA/RA and Engineering made a determination that the change here was not a significant change.
+Your firm’s response does not address how validation testing was conducted without a validation plan. Moreover, the draft validation procedure submitted by your firm is inadequate in that it does not describe user needs or intended uses and does not identify acceptance criteria to be validated.
+
+3.    Failure to establish and maintain a design history file (DHF) for each type of device, as required by 21 CFR 820.30(j).
+
+For example, the DHF for the neoBLUE 3 system is incomplete in that it does not include design reviews.
+We reviewed your firm’s response and conclude that it is not adequate.
+Your firm’s response indicated that in lieu of missing design reviews for the neoBLUE 3 system DHF, your firm would perform and document a post-market review of product performance and safety. Your firm’s response, which lacks any detail regarding the post-market review, does not provide assurance that your firm’s post-market review of product performance and safety is adequate to replace design reviews.
+
+4.    Failure to establish and maintain procedures for implementing corrective and preventive action (CAPA), as required by 21 CFR 820.100(a).
+Specifically, your firm opened CAPA 000517 on March 22, 2012, to address required height adjustments for the neoBLUE 2 system with higher output replacement LED boards to obtain the same intensity as the neoBLUE 2 system with original LED boards. Your firm assigned an effectivity date and closed CAPA 000517 on January 13, 2014; however, your firm did not document effectiveness checks to ensure the action had eliminated the root cause and would prevent the nonconformance from reoccurring, as required by your firm’s Corrective and Preventive Action Procedure, QMS-000086, Rev. C. After the CAPA’s effectivity date, your firm continued to receive service calls and complaints relating to the intensity setting for the neoBLUE 2 replacement boards.
+We have reviewed your firm’s response and the adequacy of your firm’s response cannot be determined at this time as corrective actions are in progress. Your firm provided a description of its corrective actions, including the addition of required elements of an effectiveness check plan to your firm’s CAPA procedure, training QA/RA employees on the revised CAPA procedure, reviewing closed and open CAPAs, and conducting a field corrective action to update the technical bulletin, which alerts customers to adjust the neoBLUE 2 system’s height due to the higher intensity LEDs. Your firm is currently conducting a field corrective action to update the Technical Bulletin sent to all customers that have taken delivery of a LED Board Kit for the neoBLUE 2 system since February 16, 2012.
+
+5.    Failure to maintain device master records (DMRs) that include, or refer to the location of, device specifications including appropriate drawings, composition, formulation, component specifications, and software specifications, as required by 21 CFR 820.181(a).
+
+For example, your firm’s DMR for the neoBLUE 2 system did not include the schematic for the LED board, p/n 040869, Revision D, containing the higher intensity
+(b)(4)
+LED.
+We reviewed your firm’s response and conclude that it is not adequate. Your firm created a schematic for the LED printed circuit board (PCB), Revision D. Your firm states that current work instructions require the documentation and retention of schematics and that your firm will conduct an audit of the DMR for all of the transfer phototherapy products. Your firm’s response does not identify how DMRs will be created or how DMRs will be maintained to prevent recurrence.
+6.    Failure to establish and maintain procedures for receiving, reviewing, and evaluating complaints by a formally designated unit, as required by 21 CFR 820.198(a).
+
+For example, your firm failed to follow its Complaint Handling Procedure, QMS-000050, Rev. H, which defines a complaint as “any written, electronic, or oral communication that alleges deficiencies related to the identity, quality, durability, reliability, safety, effectiveness, or performance of a product after it is released for distribution” and requires that customer communications are evaluated using the Complaint Decision Tree and complaints are recorded. Your firm failed to initiate a complaint record for service calls including, but not limited to: SR# 1-188748194 received on March 4, 2014, for a customer stating she was unable to decrease the intensity of a neoBLUE system to less than 47 uW; and SR# 1-94651465 received on June 5, 2013, for the neoBLUE 2 system with latest LED board being out of specification.
+We reviewed your firm’s response and conclude that it is not adequate. Your firm provided a description of its corrective actions, including revising the regulatory review of non-complaint service calls, retraining Natus Medical Incorporated (“Natus Medical”) technical service personnel, reviewing non-complaint service calls and subsequently creating complaint records for newly discovered complaints, and trending complaints.
+Your firm states that service call logs were reviewed and “Calls were searched for Key Words to filter for obvious complaint language;” however, your firm did not define what constitutes “obvious complaint language” and did not define a procedure for implementing this filter. Additionally, the presentation attached to your firm’s response, which was used to retrain your firm’s employees on identifying complaints, is inadequate. Slide 12 of the presentation instructs employees to “Attach only emails and comments with applicable details and info;” however, your firm’s response does not define what constitutes “applicable details and info” to discern what should be included in complaint files. Your firm’s response also did not describe how training would be evaluated to determine its effectiveness.
+
+Our inspection also revealed that your firm’s neoBLUE 2 system, which contains the replacement LED board with the higher intensity
+(b)(4)
+LED, is misbranded under section 502(t)(2) of the Act, 21 U.S.C. § 352(t)(2), in that your firm failed or refused to furnish material or information respecting the device that is required by or under section 519 of the Act, 21 U.S.C. § 360i, and 21 CFR Part 806 – Medical Devices; Reports of Corrections and Removals regulation. The violation includes the following:
+
+Failure to report a medical device correction or removal within 10 working days of initiating such correction or removal to remedy a violation of the Act which may present a risk to health to FDA is a violation of 21 CFR § 806.10.
+For example, your firm implemented ECO 10967 on November 22, 2011, which incorporated higher intensity
+(b)(4)
+LEDs into the replacement LED boards for the neoBLUE 2 system. Your firm released three technical bulletins alerting customers to adjust the neoBLUE 2 systems’ height due to the higher intensity LEDs. Revision A was sent to all customers under ECO 10967 beginning on November 22, 2011. Your firm received complaints regarding confusion in neonatal intensive care units (NICUs) due to the change to higher intensity LEDs and initiated CAPA 000517 on March 22, 2012. Revision B was released to some customers under CAPA 000517 and ECO 13261 on February 22, 2013, and Revision C was released to some customers under ECO 14133 on September 11, 2013. Your firm failed to report these corrections to FDA until November 19, 2014 when your firm provided a Report of Correction or Removal to FDA, which has been determined to be a Class 2 recall.
+
+Our inspection also revealed that neoBLUE
+3 system is adulterated under section 501(f)(1)(B) of the Act, 21 U.S.C. § 351(f)(1)(B), because your firm does not have an approved application for premarket approval (PMA) in effect pursuant to section 515(a) of the Act, 21 U.S.C. § 360e(a), or an approved application for an investigational device exemption under section 520(g) of the Act, 21 U.S.C. § 360j(g).  The device is also misbranded under section 502(o) the Act, 21 U.S.C. § 352(o), because your firm did not notify the Agency of your firm’s intent to introduce the device into commercial distribution in that a notice or other information respecting the modification to the device was not provided to the FDA as required by section 510(k), 21 U.S.C. § 360(k), and 21 CFR 807.81(a)(3)(i).
+
+Specifically, your firm has modified the neoBLUE devices
+cleared under K022196. The neoBLUE devices cleared by FDA contained LED boards with two intensity settings (high and low) and included approximately 750 LEDs. Since device clearance, your firm has made the following modifications to the neoBLUE 2 systems:
+
+Changing the LEDS utilized in the PCB to have higher intensity LEDs than the cleared device; and
+Modifying the PCB with different circuitry and fewer LEDs, which is said to improve heat management and reliability of the device.
+
+The PCB of the neoBLUE device is a core and integral part of the system and directly impacts the safety and effectiveness of the device. The PCB is responsible for ensuring that the intensity being delivered to the patient stays within the defined limits. If the PCB component does not stay within these limits, the patient could receive too much, or alternately, too little intensity. Such occurrences would have a direct effect on the device’s safety and effectiveness, respectively.  As such, a new 510(k) is required for this device under 21 CFR 807.81(a)(3).
+
+For a device requiring premarket approval, the notification required by section 510(k) of the Act, 21 U.S.C. § 360(k), is deemed satisfied when a PMA is pending before the Agency, 21 CFR 807.81(b).  The kind of information your firm needs to submit in order to obtain approval or clearance for your firm’s device is described on the Internet at
+http://www.fda.gov/MedicalDevices/DeviceRegulationandGuidance/HowtoMarketYourDevice/default.htm
+. FDA will evaluate the information your firm submits and decide whether your firm’s product may be legally marketed.
+
+Our office requests that Natus Medical immediately cease activities, su
+ch as those discussed above, which result in the misbranding and/or adulteration of the neoBLUE devices.
+
+Your firm should take prompt action to correct the violations addressed in this letter. Failure to promptly correct these violations may result in regulatory action being initiated by the FDA without further notice. These actions include, but are not limited to, seizure, injunction, and civil money penalties. Also, federal agencies may be advised of the issuance of Warning Letters about devices so that they may take this information into account when considering the award of contracts. Additionally PMAs for Class III devices to which the Quality System regulation violations are reasonably related will not be approved until the violations have been corrected. Requests for Certificates to Foreign Governments will not be granted until the violations related to the subject devices have been corrected.
+Please notify this office in writing within fifteen business days from the date you receive this letter of the specific steps your firm has taken to correct the noted violations, as well as an explanation of how your firm plans to prevent these violations, or similar violations, from occurring again. Include documentation of the corrections and/or corrective actions (which must address systematic problems) that your firm has taken. If your firm’s planned corrections and/or corrective actions will occur over time, please include a timetable for implementation of those activities. If corrections and/or corrective actions cannot be completed within fifteen business days, state the reason for the delay and the time within which these activities will be completed. Your firm’s response should be comprehensive and address all violations included in this Warning Letter.
+
+FDA is also aware that your firm was marketing and distributing an uncleared/unapproved version of neoBLUE 2 system in the U.S. without 510(k) clearance or PMA approval. The neoBLUE 2 system includes the neoBLUE 2 without timer, neoBLUE 2 with timer, and neoBLUE 2 replacement LED board. This version appears to be a modified version of the neoBLUE device
+, cleared under K022196.
+We have reviewed your firm’s response dated December 1, 2014, and determined that it is not adequate. The response indicated that a traditional 510(k) for the higher irradiance output for the NeoBLUE 2 replacement panel was submitted on September 29, 2014. FDA acknowledges that your firm has submitted a 510(k) to the Agency, however, your firm has not confirmed that it has stopped distributing these devices.  Additionally, your firm has not provided corrective actions addressing the devices that are currently in distribution.
+Your firm’s response should be sent to: U.S. Food and Drug Administration Seattle District 22215 26th Avenue SE, Suite 210, Bothell, Washington 98021. Refer to the WL SEA 15-13 when replying. If you have any questions about the content of this letter, please contact: Compliance Officer Katherine L. Arnold at 425-302-0437.
+Finally, you should know that this letter is not intended to be an all-inclusive list of the violations at your firm’s facility. It is your firm’s responsibility to ensure compliance with applicable laws and regulations administered by FDA. The specific violations noted in this letter and in the Inspectional Observations, FDA 483, issued at the close of the inspection may be symptomatic of serious problems in your firm’s manufacturing and quality management systems. Your firm should investigate and determine the causes of the violations, and taken prompt actions to correct the violations and bring the products into compliance.
+
+Sincerely,
+/S/
+
+Miriam R. Burbach
+District Director
+
+cc: Glen D. Reule, Senior Director of Global Operations
+Natus Medical Incorporated
+5900 1st Avenue South
+Seattle, Washington 98108
+
+More in
+2015

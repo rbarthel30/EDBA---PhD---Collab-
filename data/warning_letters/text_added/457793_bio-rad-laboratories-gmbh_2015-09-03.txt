@@ -1,0 +1,316 @@
+Source: https://www.fda.gov/ICECI/EnforcementActions/WarningLetters/2015/ucm511863.htm (FDA page (fda.gov or archived copy))
+
+Inspections, Compliance, Enforcement, and Criminal Investigations
+
+Home
+
+Inspections, Compliance, Enforcement, and Criminal Investigations
+
+Compliance Actions and Activities
+
+Warning Letters
+
+2015
+
+Department of Health and Human Services
+Public Health Service
+Food and Drug Administration
+
+10903 New Hampshire Avenue
+Silver Spring, MD 20993
+
+WARNING LETTER
+VIA UNITED PARCEL SERVICE
+SEP 3, 2015
+Anita Glombik
+General Manager
+Bio-Rad Laboratories GmbH
+Heidemannstrasse 164
+Munchen, Germany 80939
+
+Dear Ms. Glombik
+:
+
+During an inspection of your firm located in Munchen, Germany on
+January 19, 2015 through January 22, 2015, an investigator from the United States Food and Drug Administration (FDA) determined that your firm manufactures Hemoglobin Capillary Collection Systems (HCCS), ALA/PBG kits and Porphyrin kits
+.  Under section 201(h) of the Federal Food, Drug, and Cosmetic Act (the Act), 21 U.S.C. § 321(h), these products are devices because they are intended for use in the diagnosis of disease or other conditions or in the cure, mitigation, treatment, or prevention of disease, or to affect the structure or function of the body.
+
+This inspection revealed that these devices are adulterated within the meaning of section 501(h) of the Act, 21 U.S.C. § 351(h), in that the methods used in, or the facilities or controls used for, their manufacture, packing, storage, or installation are not in conformity with the current good manufacturing practice requirements of the Quality System regulation found at Title 21, Code of Federal Regulations (CFR), Part 820.
+
+We received your response dated 02/12/2015 from Susanne Karg, QA/RA Manager dated February 12, 2015 concerning our investigator’s observations noted on the Form FDA 483 (FDA 483), List of Inspectional Observations, which was issued to your firm. We address this response below, in relation to each of the noted violations. These violations include, but are not limited to, the following:
+
+1.
+
+Failure to establish and maintain procedures for implementing corrective and preventive action, as required by 21 CFR 820.100(a). Your firm provided the Corrective and Preventive Action (CAPA) Management European Procedure Reference: ESO/QA/007 Version 2 Application date: 04/11/2014 when the FDA investigator requested your firm’s CAPA procedure. Review of the procedure revealed that it does not include any requirements to verify/validate the actions to ensure such actions do not adversely affect the devices or a requirement for analyzing sources of nonconformities using appropriate statistical methodologies. In addition, review of your firm’s Listing of Corrective Actions from Deviations Reports provided by your firm shows that your firm did not complete CAPA forms as required by the corporate CAPA procedure and the CAPA Aktionsplan Form F-QA-21_Rev.0. For example, nonconforming report (NCR) Nr. 840-66 was opened by your firm to address how an individual in the QC Laboratory mixed up steps when using the Instructions for Use for the ALA/PBG kits and NCR Nr. 840-74 was opened due to a packaging error made by an employee. Review of NCR forms Nr. 840-66 and Nr. 840-74 showed that not all of the corrective and preventive actions were recorded or verified. When asked whether your firm had verified the effectiveness of the corrective and preventive actions, Ms. Karg, Quality Assurance and Regulatory Affairs Manager, stated that your firm has not been tracking whether preventive actions are implemented and that your firm does review process and product deficiencies twice a year but nothing was noted about these two records.
+
+We reviewed your firm’s response and conclude that it is not adequate. Your firm indicated that the combination of CAPA and Nonconforming Report (NCR) procedures had at times made it unclear when to initiate a CAPA and agreed that the procedures do not provide clear guidance on the use of statistical analysis or other data analysis that provides guidance as to when a CAPA may be necessary. To address these deficiencies, your firm has provided the following actions to be completed no later than 05/18/2015:
+1.
+
+Opened CAPA Number 551 which is currently open and your firm will provide an update to FDA on 05/18/2015. In this CAPA, your firm provided work instructions for managing correction and preventive actions.
+2.
+
+In addition to the European CAPA management process ESO/QA/007  your firm prepared a local CAPA work instruction and template which included the following:
+a.  Statistical methods and sources for CAPA initiation
+b.  Investigations to understand factors and root cause, results, and dates
+c.
+
+Identification of actions to take for corrections and improvements
+d.
+
+Description of verification / validation activities to ensure that the changes do not adversely affect product or process
+e.
+
+Implementation of identified actions
+f.
+
+Transmission of information as required concerning the actions taken
+g.
+
+A check of effectiveness
+3.
+
+The revised procedure separates the nonconforming requests from the CAPA process; created new CAPA and NCR templates; and prepared one example using the revised NCR template.
+4.
+
+Review all CAPAs initiated over the last year to evaluate whether the records fulfill the requirement for a CAPA and to transfer the CAPAs to the new template.
+5.
+
+Train personnel responsible for the NCR and CAPA processes with revised procedures and templates.
+
+Your response is not adequate because your firm did not indicate whether it had evaluated and made any corrections to NCR forms Nr. 840-66 and Nr. 840-74 in order to verify that the corrective and preventive actions taken by your firm were adequately completed and documented. In addition, your firm did not provide a revised CAPA template for both NCR Nr. 840-66 and Nr.840-74. Your firm provided a revised NCR form for NCR810-7 as an example of the new NCR template. Your firm indicated that it would complete a retrospective review of all CAPAs initiated
+(b)(4)
+but your firm did not provide a valid rationale for selecting a review timeframe of only
+(b)(4)
+. Also, your firm provided a revised procedure that separates the nonconforming request from the CAPA process; however, training records were not provided.
+
+2.
+
+Failure to maintain a record of the investigation by the formally designated unit identified in paragraph (a) of this section, when an investigation is made under this section as required by 21 CFR 820.198(e). Specifically, review of a listing of complaints provided by your firm revealed that International Customer Complaint Report (ICCR) Nr. 03/13 regarding readings of control values being too low for Porphyrin kits Catalog Nr. 1875001 and Batch
+(b)(4)
+did not contain all required elements of the investigation conducted by your firm. For example, investigation of the controls was conducted by a QC check; however, the QC release testing was not documented. According to Mr. Kurt (NMI) Pawlitschko, Technical Support Specialist, someone conducted the QC check on 01/13/2013 and stated that if any anomalies were found with the QC release testing it would have been recorded. The date of the investigation was not documented. The corrective action including training and follow-up of the replacement kits were not documented. Your response to the complainant was not recorded.
+
+Your response dated 02/12/2015 is not adequate. Your firm indicated that it uses four different procedures for management of ICCR activities and that documentation for complaint records is stored in both,
+(b)(4)
+. Your firm acknowledged that their system can be confusing for complaint record review. To address these deficiencies, your firm has provided the following actions to be completed no later than 03/16/2015:
+1.
+
+Opened CAPA Number 550 to investigate and correct this deficiency and your firm will provide an update to FDA on 05/18/2015. In this CAPA, your firm provided a retrospective review of complaint ICCR Nr. 03/13. The retrospective review contains the date of the review, the investigation and the follow-up regarding the complaint. This review also included two similar complaints for non-US product that were identified during the inspection: ICCR Nr. 42/14 and ICCR Nr.: 41/14.
+2.
+
+Revised the local manufacturing complaint investigation procedure and template to ensure better alignment with current Managing Vigilance Activities and International Customer Complaints for Medical Device and IVD Products-Complaint Investigation-International Bio-Rad Regulatory Procedure (IBR-001) and reduce redundancy of information across forms/ templates. Procedure ICCR Work Instructions AA-QC-19.05-04 Revision 4 was provided.
+3.
+
+Provided one sample of complete complaint investigation for a complaint ICCR 41/14 using the revised procedure and template. In addition, your firm provided a retrospective review of ICCR Nr. 42/14 and ICCR 03/13 on the updated ICCR investigation template.
+4.
+
+Your firm is in the process of reviewing all complaint records received over the last year to ensure manufacturing investigation activities and conclusions were performed and included in the official complaint record (database and local complaint record). Records will be corrected or redone in the new template.
+5.
+
+Indicated a global review of complaint management procedures would be completed to ensure compliance with 21 CFR Part 803 requirements.
+6.
+
+Site personnel responsible for complaint activities will be retrained.
+7.
+
+In the retrospective review for all three complaints your firm indicates the complaints did not fulfill the requirements for a CAPA based on high risk or statistical relevance.
+
+Your response is not adequate because the retrospective review of ICCR 03/13 Investigation states that the “product concern as
+Porphyrin by Column Kit and Lypocheck Quantitative Urine Control, high control. Your firm incorrectly documented the complaint in the retrospective review of ICCR 03/13. Your firm did not provide a rationale for why a
+(b)(4)
+retrospective review is a sufficient timeframe. Your firm has also not provided evidence that staff has been trained to these new procedures.
+
+3.
+
+Failure
+to establish and maintain procedures for validating the device design, as required by 21 CFR 820.30(g). Specifically, review of the design validation clinical study for the HCCS project titled, “
+(b)(4)
+” Revision 1.0 dated 12/02/2008 indicated that the raw data and test results were recorded in February 2009,
+(b)(4)
+was performed before shipping to the US for the human trials.  Neither Mr. Stadlbauer nor Mr. Dauner of Bio-Rad could explain why your firm did not wait for the QC of
+(b)(4)
+. The identification of the kits was not recorded in the protocol and the raw data was not identified in the summary of the DHF.  In addition, labeling of the kits used in the study was not documented in the DHF. Your firms Management agreed that the internal procedure was not followed and the prototype used for the study was developed and not manufactured according to the internal procedures.  Your firms management was informed that all required design validation data must be retained in the DHF including the identification of the kits, method(s), dates and individuals that performed the testing.
+
+Your response dat
+ed 02/12/2015 is not adequate. Your firm indicated that
+(b)(4)
+, your firm provided the following actions to be completed no later than 05/04/2015 and state that you will provide an update to FDA on 05/18/2015. Your firm provided the following:
+1.
+
+Opened CAPA Number 549 to investigate and will provide an update to FDA on 05/18/2015. CAPA 549 contains a retrospective declaration from persons who were in charge of manufacturing and quality control of the HCCS reagent within production department, product including purchase orders, a TSCA Certificate and chromatograms.
+2.
+
+A revised Product Development and Design Changes procedure (VA-4.01) and included the following additions:
+a.  Specific requirements for the products used in the validation studies.
+b.  Requirement for Design Validation documentation to include product identification for products used in the studies.
+
+In addition, your firm provided a memo which documents that the material used in the formulation and testing results of the prototype used in US human trials that shows acceptable functional performance. Your firm provided purchase orders for lot
+(b)(4)
+and Bio-Rad dated 05/15/2008, however they could not be assessed as English translated versions were not provided. Your firm provided chromatograms dated 05/16/2008 with no identifying numbers connecting lot Z9999-00001 as the lot in test.  Additionally, your firm has not provided updated procedure Product Development and Design Change. Your firm has also not provided training records indicating that staff has been trained to these new procedures.
+
+4.
+
+Failure to establish and maintain procedures for verifying the device design, as required by 21 CFR 820.30(f). Mr. Stadlbauer and Mr. Evan’s states your firm’s design verification procedure which includes the design control procedures was not approved and provided multiple versions of the procedure,
+Product Development and Design Changes
+VA-4.01, the current version and the version in use during
+(b)(4)
+. Four verification test protocols associated with
+(b)(4)
+were reviewed during the inspection. Three protocols were revised on 01/14/2015 to include acceptance criteria. All four protocols were not approved before testing was conducted; raw data and results were generated before the protocol approval the operator who generated the results was not identified in the chromatograms. All protocols were not approved before testing and the acceptance criteria were not defined before testing.
+
+Your response dated 02/12/2015 is not adequate
+.
+Your firm indicated that the practice within the Munich team that protocols and acceptance criteria are discussed within the team before the documentation is developed. To address these deficiencies, your firm has provided the following actions to be completed no later than 05/04/2015. Your firm provided:
+1.
+
+Your firm’s Corrective Action and Preventive Action (CAPA), Number 548 to investigate and your firm will provide an update to FDA on 05/18/2015. CAPA 548 contains a retrospective review of the DHF and provided verification of Procedure for Design Development and Design Change.
+2.
+
+A revised Product Development and Design Changes procedure (VA-4.01) and included the following additions:
+a.
+Requirements and responsibilities for each Design Verification
+b.
+Specific requirements for the development and approval of testing protocols and acceptance criteria
+c.
+Specific requirements for sample size and justification
+d.
+Requirements for Design Verification documentation including individuals performing the tests, dates and methods used.
+3.
+
+A memo to file that outlines the signature timelines for the approval of design verification protocols, including:
+a.
+
+Additional traceability information on the samples used for testing
+b.
+
+Clarification of protocols including methods, acceptance criteria, data required, individuals performing the tests and dates
+
+Your firm’s response is not adequate because, although your firm states that protocols were reviewed and approved by US team members before performance of the study, the protocols were signed after the finalization of the study. Your firm did not provide a copy of all approved, revised procedures; and training records associated with new processes and procedures; and evidence of implementation of new procedures.
+
+5.
+
+Failure to establish and maintain procedures to ensure that the design requirements relating to a device are appropriate and address the intended use of the device, including the needs of the user and patient, as required by 21 CFR 820.30(c). During the inspection, Mr. Stadlbauer provided a copy of the HCCS Design Input Specification document revision #1.0 with Date 03/04/2009. The design input protocol was not approved until 06/05/2009 and the sign off date was January/February 2009. Your firm stated that version of the input specification was actually the output specifications. Your firm provided a current design control procedures that is in the draft stage. The versions of the procedure that was in place at the time of the HCCS project did require a design input report but there were no design input requirements reviewed and approved by the designated individual(s).
+
+Your response dated 02/12/2015 is not adequate. Your firm indicated that the initial design input must be established and approved with signatures before the formal design process begins, and this should have been in place for the HCCS project. To address these deficiencies, your firm has provided the following actions to be completed no later than 05/09/2015. Your firm provided:
+
+1.
+
+A Corrective Action and Preventive Action (CAPA), Number 546, to investigate and will provide an update to FDA on 05/18/2015.
+2.
+
+A revised Product Development and Design Changes procedure (VA-4.01) to ensure that the following elements are included:
+a.
+
+A defined stage gate process that provides status, technology and business assessment, and documentation at appropriate intervals
+b.
+
+Requirements and responsibilities for stage documentation and approvals
+c.
+
+Requirements for the Design History File with document approvals and version control.
+3.
+
+The Product Development and Design Changes procedure (VA 4.01) includes the following requirements for Design Inputs:
+a.
+Establishment and approval of inputs before the design process begins, including user requirements and the intended use
+b.
+A review process for incomplete, ambiguous or conflicting requirements
+c.
+An approval by defined individuals with signature and date
+4.
+
+A memo to file that describes the adequacy of the initial design inputs. Your response is not adequate because your firm did not provide a copy of an approved, revised Product Development and Design Changes procedure; and training records associated with the procedure; and evidence of implementation of the new procedures.
+
+6.
+
+Failure to establish and maintain procedures to ensure that formal documented reviews of the design results are planned and conducted at appropriate stages of the device's design development, as required by 21 CFR 820.30(e). Specifically, the current approved version of the
+Product Development and Design Changes
+version 8 dated: 06/28/2013 indicated design review meeting should be held. The protocol did not specify when the design review meetings should be held and the attendance requirement. Your firm was unable to provide evidence that a design review meeting was conducted for the HCCS project. Your firm recently created a List of DHF documents for the HCCS project which contained meeting minutes for a R&D meeting. Your firm’s management did indicate there was a Kick Off meeting for the HCCs project that was held in May 2008; however, the occurrence of the meeting was not recorded in the DHF. In addition, the only evidence of a Design Transfer meeting was found on a Launch Phase Review Form which was initialed and dated 06/19/2009. A Launch Plan Document Form Revision 1.0 dated 03/09/2009 and signed as approved on 06/04/2009 which is the same day of 510(k) clearance was obtained allowing the HCCS to be sold in the US. The Launch Plan did include a marketing strategy for the HCCS system but did not include the production and design transfer responsibilities, work instructions and labeling of the new reagents and kits.
+
+Your response dated 02/12/2015 is not adequate. Your firm indicated that the procedures and related documentation did not include the individuals and their responsibility and documentation was not organized in the Design History File. To address these deficiencies, your firm has provided the following actions to be completed no later than 05/09/2015.
+1.
+
+Corrective Action and Preventive Action (CAPA), Number 547 to investigate and will provide an update to FDA on 05/18/2015. CAPA 547 contains a retrospective review of the DHF and verification of the Procedure for Design Development and Design
+Change.
+2.
+
+A revised Product Development and Design Changes procedure (VA-4.01) and included the following additions:
+a.
+
+Defined Design Reviews at each development stage
+b.
+
+Requirements and responsibilities for each Design Review
+c.
+
+Requirements for an independent reviewer that does not have responsibility for the design stage under review
+d.
+
+Requirements for the Design Review documentation including the identification of the design, date and individuals participating
+3.
+
+A memo to file that summarizes the design reviews conducted for the HCCS project.
+
+Your response is not adequate because your firm did not include another independent reviewer per FDA requirements in the new procedure, and indicates that this addition will be included in the new SOP. Furthermore, your firm was unable to include documentation of conference calls where the status and technical factors were discussed between the Munich and US teams to include in the DHF. Your firm did not provide a copy of an approved
+Product Development and Design Changes
+procedure; and training records associated with the procedure; and evidence of implementation of the new procedures.
+
+7.
+
+Failure of management with executive responsibility to review the suitability and effectiveness of the quality system at defined intervals and with sufficient frequency according to established procedures to ensure that the quality system satisfies the requirements of this part and the manufacturer's established quality policy and objectives, as required by 21 CFR 820.20(c). Specifically, the procedure
+Management Reviews European Procedure
+Reference: ESO/QA/004 Version 1 Effective Date: 01/25/2012 indicates that two management review meetings should be held two times a year. The first review meeting would allow management to review inputs to establish an action plan and the second review meeting would serve as a follow-up meeting to plan and review the progress of the plan. Review of the meeting records indicated that only one management meeting was held in 2013 and the two most responsible individuals at the facility (both the General Manager and Territory Manager) were not in attendance at the meeting.
+
+Your response dated 02/12/2015 is not adequate. Your firm indicated that the procedure provides general attendance requirements and frequencies but does not define the specific role or responsibilities for each organization. To address these deficiencies, your firm has provided the following actions to be completed no later than 02/27/2015:
+1.
+
+Corrective Action and Preventive Action (CAPA), Number 552 to investigate and will provide an update to FDA on 05/18/2015. CAPA 552 contains a retrospective review of the management meetings for 2013 and 2014 which includes a justification for absentees for the review meetings
+2.
+
+A revised European procedure to provide clear requirements for the local organization
+3.
+
+A prepared local procedure to provide additional specific detail requirements that are applicable for the local organization, as follows:
+a.
+
+Clarify which levels of Management must attend each meeting
+b.
+
+Specify rules for allowing a delegate or alternate for the meeting
+c.
+
+Clarify meeting frequency and the types of meetings to be conducted.
+4.
+
+A memo to file, following an assessment of the last 2 management review records
+
+Your response is not adequate because your firm did not provide a copy of all approved, revised procedures; and training records associated with new processes and procedures; and evidence of implementation of new procedures.
+
+U.S. federal agencies may be advised of the issuance of Warning Letters about devices so that they may take this information into account when considering the award of contracts.  Additionally, premarket approval applications for Class III devices to which the Quality System regulation deviations are reasonably related will not be approved until the violations have been corrected.
+
+Please notify this office in writing within fifteen business days from the date you receive this letter of the specific steps your firm has taken to correct the noted violations, including an explanation of how your firm plans to prevent these violations, or similar violations, from occurring again.  Include documentation of the corrections and/or corrective action (which must address systemic problems) that your firm has taken.  If your firm’s planned corrections and/or corrective actions will occur over time, please include a timetable for implementation of those activities.  If corrections and/or corrective actions cannot be completed within fifteen business days, state the reason for the delay and the time within which these activities will be completed.  Please provide a translation of documentation not in English to facilitate our review. We will notify you regarding the adequacy of your firm’s response and the need to re-inspect your firm’s facility to
+verify that the appropriate corrections and/or corrective actions have been made.
+
+Your firm’s response should be sent to:
+Food and Drug Administration, Center for Devices and Radiological Health, Office of Compliance, Field Inspections Support Branch, White Oak Building 66, Rm 2622, 10903 New Hampshire Ave., Silver Spring, MD 20993.
+Refer to CMS case #457793 when replying
+.
+If you have any questions about the contents of this letter, please contact: Courtney H. Lias,
+OIR Division Director at 301-796-5458.
+
+Finally, you should know that this letter is not intended to be an all-inclusive list of the violations at your firm’s facility.  It is your firm’s responsibility to ensure compliance with applicable laws and regulations administered by FDA.  The specific violations noted in this letter and in the Inspectional Observations, FDA 483, issued at the close of the inspection may be symptomatic of serious problems in your firm’s manufacturing and quality management systems.  Your firm should investigate and determine the causes of the violations, and take prompt actions to correct the violations and bring the products into compliance.
+
+Sincerely yours,
+/S/
+Alberto Gutierrez
+Director
+Office of In Vitro Diagnostics and
+Radiological Health
+Center for Devices and
+Radiological Health
+
+Close Out Letter
+
+Bio-Rad Laboratories GmbH - Close Out Letter 7/29/16
+
+More in
+2015

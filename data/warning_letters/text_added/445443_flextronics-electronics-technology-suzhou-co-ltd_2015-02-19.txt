@@ -1,0 +1,223 @@
+Source: https://www.fda.gov/ICECI/EnforcementActions/WarningLetters/2015/ucm459922.htm (FDA page (fda.gov or archived copy))
+
+Inspections, Compliance, Enforcement, and Criminal Investigations
+
+Home
+
+Inspections, Compliance, Enforcement, and Criminal Investigations
+
+Compliance Actions and Activities
+
+Warning Letters
+
+2015
+
+Department of Health and Human Services
+Public Health Service
+Food and Drug Administration
+
+10903 New Hampshire A venue
+White Oak Building 66
+Silver Spring, MD 20993
+
+WARNING LETTER
+
+Feb. 19, 2015
+
+VIA UNITED PARCEL SERVICE
+
+Mr. Michael M. McNamara
+Chief Executive Officer
+Flextronics International, Ltd.
+2 Changi South Lane
+Singapore 486123
+Republic of Singapore
+
+Dear
+Mr. McNamara:
+
+During an inspection of your firm, Flextronics Electronics Technology Co., Ltd., located in Suzhou, China
+,
+on
+October 13, 2014, through October 16, 2014, an investigator from the United States Food and Drug Administration (FDA) determined that your firm manufactures patient arrhythmia monitors
+. Under section 201(h) of the Federal Food, Drug, and Cosmetic Act (the Act), 21 U.S.C. § 321(h), these products are devices because they are intended for use in the diagnosis of disease or other conditions or in the cure, mitigation, treatment, or prevention of disease, or to affect the structure or function of the body.
+
+This inspection revealed that these devices are adulterated within the meaning of section 501(h) of the Act, 21 U.S.C. § 351(h), in that the methods used in, or the facilities or controls used for, their manufacture, packing, storage, or installation are not in conformity with the current good manufacturing practice requirements of the Quality System regulation found at Title 21, Code of Federal Regulations (CFR), Part 820.
+
+We received a response from
+Ms. Xianyan Chen, General Manager, dated October 30, 2014, concerning our investigator’s observations noted on the Form FDA 483 (FDA 483), List of Inspectional Observations, which was issued to your firm. We address this response below, in relation to each of the noted violations.
+These violations include, but are not limited to, the following:
+
+1.
+
+Failure to
+ensure that when the results of a process cannot be fully verified by subsequent inspection and test, that the process shall be validated with a high degree of assurance and approved according to established procedures, as required by 21 CFR 820.75(a).
+For example:
+
+a.
+
+Your “Process Validation Procedure (Medical)” requires
+(b)(4)
+runs to be performed for Process Qualification (PQ). However, your firm did not perform PQ for its new
+(b)(4)
+, Serial number VC- 20119.
+
+b.
+
+Two Installation Qualification/Operational Qualification (IQ/OQ) protocols and reports
+for the
+(b)(4)
+do not contain adequate documentation. For example:
+
+i.
+The OQ report contains no identification of the
+(b)(4)
+used, or the associated
+(b)(4)
+used, to measure the
+(b)(4)
+OQ runs.
+
+ii.
+The OQ report contains no indication of the calibration status of the
+(b)(4)
+, or the associated
+(b)(4)
+, used for the validation.
+
+iii.
+Your firm did not specify the equipment used to verify the
+(b)(4)
+during the
+(b)(4)
+run.
+
+iv.
+The
+
+following
+
+data were not recorded during the
+(b)(4)
+run:
+(b)(4)
+run.
+
+The adequacy of your firm’s response cannot be determined at this time. Your firm stated that it would revise its procedures, process validation template forms, and perform verifications on procedures, protocols, and templates that were approved before implementation. However, your firm has not implemented these corrective actions or performed effectiveness checks.
+
+2.
+
+Failure to establish and maintain procedures to ensure that sampling methods are adequate for their intended use and to ensure that when changes occur the sampling plans are reviewed, as required by 21 CFR 820.250(b). For example:
+
+a.
+
+Your firm’s sampling plans for measurements of incoming components
+(b)(4)
+in the “General/QA Operation Work”Instruction, require
+(b)(4)
+units be tested regardless of the total lot quantity.
+
+b.
+
+Your firm's “Process Validation Procedure (Medical)” and “Statistical Process Control Procedure” do not include adequate requirements for the number of units to be run during OQ and PQ/PV, nor does it refer to the valid statistical rationale to be used during this testing.
+
+c.
+
+Document #
+(b)(4)
+and the “IQ OQ Report for
+(b)(4)
+” document that during the
+(b)(4)
+setting OQ runs. No valid statistical rationale for testing one of each of three models was documented in the protocol or the report. Additionally, there was no documented statistical rationale for your firm's decision to run and test a total number of
+(b)(4)
+for the OQ run.
+
+We reviewed your firm’s response and conclude that it is not adequate because a complaint analysis is not sufficient to identify whether any potential risks of this sampling plan requires other corrective actions.
+Additionally, your firm stated it stopped usage of the
+(b)(4)
+machine; that it would revise its procedures to provide statistical rationales for testing and sample sizes; perform training; and verify the effectiveness of its corrective actions. However, your firm has not implemented these corrective actions or performed effectiveness checks.
+
+3.
+
+Failure to establish and maintain procedures for receiving, reviewing, and evaluating complaints by a formally designated unit, as required by 21 CFR 820.198(a).
+
+For example, your firm's “Customer Complaint Procedure (Medical)” includes requirements that specific information is recorded, including
+customer (complainant) name and contact information, the date of first notification, and to ensure that the date and results of the investigation are recorded in the record of investigation.
+
+However,
+(b)(4)
+complaint files reviewed failed to include all required data elements, including
+the correct name, address, and phone number of the complainant; the dates and results of the investigations, and all replies to the complainant.   Additionally, in one of the complaints, the date the complaint was received was not recorded accurately, and in
+(b)(4)
+of the
+(b)(4)
+complaints, not all of the corrective actions were documented, including the corrections made to the affected units.
+
+We reviewed your firm’s response and conclude that it is not adequate. Your firm stated that it reviewed and revised its previous complaint files; however, it did not state what the scope of the review was.
+Your firm has not provided evidence that it performed retrospective reviews of complaints that had inadequate documentation, to determine whether the missing information affected the complaint investigation, and whether corrective action was required as a result of the investigation.
+
+4.
+
+Failure to establish and maintain procedures for implementing corrective and preventive action (CAPA), as required by 21 CFR 820.100(a). For example, your firm's “Corrective Action Procedure (Medical)” and “Preventive Action Procedure (Medical)” do not include adequate requirements to ensure that all CAPA activities are documented. For example
+:
+
+a.
+
+CAR#
+(b)(4)
+does not include adequate documentation of the investigation into units produced with nonconforming
+components.
+
+b.
+
+CAR#
+(b)(4)
+and PA Number:
+(b)(4)
+of all corrective actions, including the retraining of all operators and inspectors, or the rework conducted on the
+nonconforming units involved.
+do not include adequate documentation of investigations into the affected in house units, previous complaints with the same failure mode, nonconformances in house with the same failure mode, the review of the Device History Records of the affected units, the operators involved, and the identification of all operators who perform the packaging/inspection function. Additionally, the CAR does not include documentation of the implementation
+
+c.
+
+CAR#
+(b)(4)
+: Validation testing of the corrective action to change the foam package insert was
+not adequately documented.  Your firm has no protocol with acceptance criteria and test methods approved prior to conducting the testing, and no documentation of the test results.
+
+We reviewed your firm’s response and conclude that it is not adequate. Your firm has not implemented these corrective actions. Also, your firm did not state it would complete a retrospective review of CAPA files for inadequate documentation.
+
+5.
+
+Failure to establish and maintain procedures that define the responsibility for review and the authority for the disposition of nonconforming product, as required by 21 CFR 820.90(b)(1).
+
+For example, your firm’s “Nonconformance Material Procedure (Medical)” does not ensure the disposition of
+nonconforming product is documented; including the justification for use of nonconforming product and the signature of the individual authorizing its use.
+
+We reviewed your firm’s response and conclude that it is not adequate because your firm did not perform retrospective reviews of nonconforming product reports to determine if nonconforming product was distributed without justification.
+
+U.S. federal agencies may be advised of the issuance of Warning Letters about devices so that they may take this information into account when considering the award of contracts.  Additionally, premarket approval applications for Class III devices to which the Quality System regulation deviations are reasonably related will not be approved until the violations have been corrected.
+
+Please notify this office in writing, within fifteen business days from the date you receive this letter, of the specific steps your firm has taken to correct the noted violations, including an explanation of how your firm plans to prevent these violations, or similar violations, from occurring again.  Include documentation of the corrections and/or corrective action (which must address systemic problems) that your firm has taken.  If your firm’s planned corrections and/or corrective actions will occur over time, please include a timetable for implementation of those activities.  If corrections and/or corrective actions cannot be completed within fifteen business days, state the reason for the delay and the time within which these activities will be completed.  Please provide a translation of documentation not in English to facilitate our review. We will notify you regarding the adequacy of your firm’s responses and the need to re-inspect your firm’s facility to
+verify that the appropriate corrections and/or corrective actions have been made.
+
+Your firm’s response should be sent to:
+Food and Drug Administration, Center for Devices and Radiological Health, Office of Compliance, Field Inspections Support Branch, White Oak Building 66, Rm 2622, 10903 New Hampshire Ave., Silver Spring, MD 20993.
+Refer to CMS case # 445443 when replying.
+
+If you have any questions about the contents of this letter, please contact: Daniel Walter,
+Chief, Foreign Enforcement Branch, by telephone +1 (301) 796-5587,or by fax +1 (301) 847-8139.
+
+Finally, you should know that this letter is not intended to be an all-inclusive list of the violations at your firm’s facility.  It is your firm’s responsibility to ensure compliance with applicable laws and regulations administered by FDA.  The specific violations noted in this letter and in the Inspectional Observations, FDA 483, issued at the close of the inspection may be symptomatic of serious problems in your firm’s manufacturing and quality management systems.  Your firm should investigate and determine the causes of the violations, and take prompt actions to correct the violations and bring the products into compliance.
+
+Sincerely yours,
+/S/
+Jan B. Welch, MHS, MT (ASCP) SBB
+Acting Director
+Office of Compliance
+Center for Devices and
+Radiological Health
+
+More in
+2015
